@@ -51,7 +51,7 @@
   <section class="audit"><div><strong id="audit-label">全項目のデータ・表示・出典を監査中</strong><p id="audit-detail">市場ライブと公式観測値を分離し、未取得・旧実測・取得失敗を隠さず確認します。</p></div><time id="audit-time">データ読込中</time></section>
   <section class="panel quality-panel" aria-labelledby="quality-title"><header class="quality-head"><div><small>同一版・鮮度・証拠・検証</small><h2 id="quality-title">データ品質と学習準備度</h2></div><span id="quality-status">品質指標を計算中</span></header><div class="quality-grid" id="quality-grid"></div><p class="quality-note" id="quality-note">総合点とは別に、入力鮮度、証拠の保存率、出典不整合、モデル検証状況を確認します。</p></section>
   <section class="panel validation-panel" aria-labelledby="validation-title"><header class="validation-head"><div><small>見せかけの精度を避ける二重検証</small><h2 id="validation-title">過去再生と90日将来検証</h2></div><span id="validation-status">検証履歴を読込中</span></header><div class="validation-grid" id="validation-grid"></div><h3 class="source-network-title">世界データ取得網</h3><div class="source-network-grid" id="source-network-grid"></div><p class="validation-note" id="validation-note">改定後の過去値による暫定検証と、当時点の情報だけを保存する将来検証を分離します。</p></section>
-  <section class="panel reliability" aria-labelledby="reliability-title"><header class="reliability-head"><div><small>経済圧力とは別の品質評価</small><h2 id="reliability-title">判断材料としての信頼度</h2></div><span>推定評価・最終判断は人間</span></header><div class="reliability-main"><article class="reliability-score" id="reliability-card"><small>信頼度｜0〜100</small><b id="reliability-score">—</b><strong id="reliability-grade">判定中</strong><p id="reliability-label"></p><span id="reliability-raw"></span></article><div class="reliability-dimensions" id="reliability-dimensions"></div></div><div class="reliability-foot"><article class="reliability-box gate"><h3>評価上限・停止条件</h3><ul id="reliability-gates"></ul></article><article class="reliability-box"><h3>未完成点と次の改善</h3><ul id="reliability-actions"></ul></article></div></section>
+  <section class="panel reliability" aria-labelledby="reliability-title"><header class="reliability-head"><div><small>経済圧力とは別の品質評価</small><h2 id="reliability-title">判断材料としての信頼度</h2></div><span>推定評価・最終判断は人間</span></header><div class="reliability-main"><article class="reliability-score" id="reliability-card"><small>信頼度｜0〜100</small><b id="reliability-score">—</b><strong id="reliability-grade">判定中</strong><p id="reliability-label"></p><button id="dashboard-retry" class="btn" type="button" hidden style="display:none">数値を再読み込み</button><span id="reliability-raw"></span></article><div class="reliability-dimensions" id="reliability-dimensions"></div></div><div class="reliability-foot"><article class="reliability-box gate"><h3>評価上限・停止条件</h3><ul id="reliability-gates"></ul></article><article class="reliability-box"><h3>未完成点と次の改善</h3><ul id="reliability-actions"></ul></article></div></section>
   <section class="hero"><div><div class="eyebrow">koya 世界戦略経済モニター</div><h1>ドルの動きから、<br>世界の広がりと縮小を見る。</h1><p>米国経済・金融政策・国債・信用ストレスと、216か国・地域の経済成長・政治安定性を一画面に統合。</p></div><div class="status"><i class="pulse"></i>公式データ監視スナップショット</div></section>
   <section class="live-fx" aria-label="ドル円リアルタイム市場表示">
     <header><div class="live-title"><span class="live-icon">◉</span><div><small>リアルタイム市場レーン</small><h2>ドル円・現在値と1分足</h2></div></div><span class="live-label"><i></i>ライブ表示</span></header>
@@ -256,8 +256,6 @@
   </section>
   <p class="foot">判定方法：経済はGDP成長率、政治は世界銀行WGI「政治的安定と暴力・テロ不在」のパーセンタイル順位を使用。統合は「どちらか赤なら赤、赤なしでどちらか黄なら黄、両方緑なら緑」。ミアシャイマー理論は構造仮説の一つとして用い、唯一の答えとは扱いません。未取得値は推測で補完しません。</p>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
 <script>
 const C={green:"#28a77c",yellow:"#d6a62e",red:"#dc5b67",unknown:"#304655"};
 const L={green:"安定・拡大",yellow:"注意・低成長",red:"高リスク・縮小",unknown:"未取得"};
@@ -612,10 +610,19 @@ function renderCountry(){
  el("method").textContent=data.worldMap.methodology[mode];
  document.querySelectorAll(".country").forEach(p=>p.classList.toggle("selected",p.dataset.iso===selected));
 }
+function loadMapLibrary(url){
+ return withDeadline(signal=>new Promise((resolve,reject)=>{
+  const script=document.createElement("script");
+  script.src=url;script.async=true;script.onload=resolve;script.onerror=()=>reject(Error("地図ライブラリを取得できません"));
+  signal.addEventListener("abort",()=>script.remove(),{once:true});document.head.append(script);
+ }),6000);
+}
 async function renderMap(){
  const [topo,countries]=await Promise.all([
-  fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(r=>r.json()),
-  fetch("https://cdn.jsdelivr.net/npm/world-countries@5.1.0/countries.json").then(r=>r.json())
+  fetchDashboardBody("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(JSON.parse),
+  fetchDashboardBody("https://cdn.jsdelivr.net/npm/world-countries@5.1.0/countries.json").then(JSON.parse),
+  loadMapLibrary("https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"),
+  loadMapLibrary("https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js")
  ]);
  countries.forEach(c=>{if(c.ccn3){nameByNumeric.set(c.ccn3,c.cca3);countryMeta.set(c.cca3,{name:c.name.common,ja:c.translations?.jpn?.common,region:c.region})}});
  const features=topojson.feature(topo,topo.objects.countries).features;
@@ -628,24 +635,36 @@ function renderLegend(){
  const labels=mode==="conflict"?["緑：観測圧力が相対的に低い","黄：軍事・紛争圧力に注意","赤：高い圧力","灰：未取得"]:["緑：安定・拡大","黄：注意","赤：高リスク・縮小","灰：未取得"];
  document.querySelectorAll(".legend span").forEach((node,index)=>{node.lastChild.textContent=labels[index]});
 }
-function recolor(){d3.selectAll(".country").attr("fill",function(){const row=data.worldMap.countries.find(x=>x.iso3===this.dataset.iso);return C[signal(row)]});renderLegend();renderCountry()}
+function recolor(){if(!data||typeof d3==="undefined")return;d3.selectAll(".country").attr("fill",function(){const row=data.worldMap.countries.find(x=>x.iso3===this.dataset.iso);return C[signal(row)]});renderLegend();renderCountry()}
 document.querySelectorAll(".modes button").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.mode;document.querySelectorAll(".modes button").forEach(x=>x.classList.toggle("active",x===b));recolor()}));
 let publicJsonHash="";
 async function sha256(text){if(!globalThis.crypto?.subtle)return"ブラウザ未対応";const bytes=new TextEncoder().encode(text);const digest=await crypto.subtle.digest("SHA-256",bytes);return Array.from(new Uint8Array(digest)).map(x=>x.toString(16).padStart(2,"0")).join("").toUpperCase()}
 const DATA_VERSION=Date.now();
 const DATA_URLS=[`./data/global-monitor.json?v=${DATA_VERSION}`,`/Koya932/oki-world-monitor/data/global-monitor.json?v=${DATA_VERSION}`];
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function withDeadline(work,ms){
+ const controller=new AbortController();let timer;
+ try{
+  const limit=new Promise((_,reject)=>{timer=setTimeout(()=>{reject(Error("応答時間の上限を超えました"));controller.abort()},ms)});
+  return await Promise.race([Promise.resolve().then(()=>work(controller.signal)),limit]);
+ }finally{clearTimeout(timer)}
+}
+function fetchDashboardBody(url){
+ return withDeadline(async signal=>{
+  const response=await fetch(url,{cache:"no-store",signal});
+  if(!response.ok)throw Error("HTTP "+response.status);
+  return await response.text();
+ },5000);
+}
 async function fetchDashboardJson(){
  let lastError;
  for(let attempt=0;attempt<2;attempt++){
-  for(const url of DATA_URLS){
+  for(const url of new Set(DATA_URLS.map(path=>new URL(path,document.baseURI).href))){
    try{
-    const response=await fetch(url,{cache:"no-store"});
-    if(!response.ok)throw Error(`HTTP ${response.status}`);
-    const text=await response.text();
+    const text=await fetchDashboardBody(url);
     const parsed=JSON.parse(text);
     if(parsed.schemaVersion<18||!parsed.overallJudgment||!parsed.integratedDiscoveryEngine||!parsed.businessCompass||!parsed.japanUsTreasuryTransmission||!parsed.decisionReliability||!parsed.modelValidation?.historicalReplay||!parsed.globalSourceNetwork)throw Error("配信JSONの版が古いか必須項目がありません");
-    publicJsonHash=await sha256(text);
+    publicJsonHash=await sha256(text).catch(()=>"検算できません");
     return parsed;
    }catch(error){lastError=error}
   }
@@ -653,16 +672,26 @@ async function fetchDashboardJson(){
  }
  throw lastError||Error("原因不明の取得失敗");
 }
+function showDashboardError(title,detail){
+ el("audit-label").textContent=title;
+ el("audit-detail").textContent=detail+"。未取得の値を0として表示しません。";
+ el("audit-time").textContent="読込未完了";
+ el("quality-status").textContent="表示できません";
+ el("validation-status").textContent="表示できません";
+ el("reliability-score").textContent="—";
+ el("reliability-grade").textContent="判定できません";
+ el("reliability-label").textContent=detail;
+ const retry=el("dashboard-retry");retry.hidden=false;retry.style.removeProperty("display");
+ retry.addEventListener("click",()=>location.reload(),{once:true});
+ const mapMessage=document.querySelector(".map-message");if(mapMessage)mapMessage.textContent=title;
+}
 async function loadDashboard(){
- try{
-  data=await fetchDashboardJson();
-  renderHeader();
-  try{await renderMap()}catch(error){document.querySelector(".map-message").innerHTML=`<div class="load-error"><div><b>世界地図の外部形状データを取得できません</b><p>数値カードは利用できます。通信回復後に再試行してください。</p><button class="btn" type="button" onclick="location.reload()">再試行</button></div></div>`}
- }catch(error){
-  el("audit-label").textContent="blocked_or_failed｜監視データを取得できません";
-  el("audit-detail").textContent=`自動再試行後も失敗しました：${error.message}。欠損を0として表示していません。`;
-  document.querySelector(".map-message").innerHTML=`<div class="load-error"><div><b>数値データを取得できません</b><p>${error.message}</p><button class="btn" type="button" onclick="location.reload()">再試行</button></div></div>`;
- }
+ try{data=await fetchDashboardJson()}
+ catch(error){showDashboardError("監視データを取得できません","再試行後も取得できませんでした："+error.message);return}
+ try{renderHeader()}
+ catch(error){showDashboardError("監視データを表示できません","データは取得しましたが画面の表示処理でエラーになりました");console.error(error);return}
+ try{await renderMap()}
+ catch{document.querySelector(".map-message").textContent="世界地図を読み込めませんでした。上の数値カードは確認できます。"}
 }
 loadDashboard();
 </script>
