@@ -29,7 +29,7 @@
     "publicHashMethod": "ブラウザで公開JSON本文のSHA-256を算出",
     "releaseManifestVersion": "KOYA-RUN-MANIFEST-1.0",
     "sheetSyncState": "observed",
-    "publicationState": "unknown",
+    "publicationState": "observed",
     "requiredSheetTabs": [
       "10_取得ログ",
       "19_日次監視",
@@ -44,7 +44,9 @@
     "publishGate": "ローカル監査、Sheet同一run読戻し、許可ファイル確認の全合格後だけ公開",
     "sheetSyncNote": "主要9タブと鮮度タブの同一run_id、値、数式、管理範囲を照合済み。",
     "sheetSyncedAt": "2026-12-10T23:26:41.007Z",
-    "sheetReadbackRunId": "KOYA-20261210T232231368Z"
+    "sheetReadbackRunId": "KOYA-20261210T232231368Z",
+    "publishedAt": "2026-12-10T23:27:49.600Z",
+    "publicReadbackRunId": "KOYA-20261210T232231368Z"
   },
   "modelValidation": {
     "modelVersion": "KOYA-DUAL-TRACK-VALIDATION-1.0",
