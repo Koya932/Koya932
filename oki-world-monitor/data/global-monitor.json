@@ -1,6 +1,6 @@
 {
   "schemaVersion": 18,
-  "generatedAt": "2026-12-10T23:22:31.368Z",
+  "generatedAt": "2026-12-13T00:31:40.172Z",
   "dashboardTimeZone": "Asia/Tokyo",
   "freshnessPolicy": {
     "basis": "as_of_now_latest_available",
@@ -24,12 +24,12 @@
     ]
   },
   "releaseControl": {
-    "runId": "KOYA-20261210T232231368Z",
-    "generatedAt": "2026-12-10T23:22:31.368Z",
+    "runId": "KOYA-20261213T003140172Z",
+    "generatedAt": "2026-12-13T00:31:40.172Z",
     "publicHashMethod": "ブラウザで公開JSON本文のSHA-256を算出",
     "releaseManifestVersion": "KOYA-RUN-MANIFEST-1.0",
     "sheetSyncState": "observed",
-    "publicationState": "observed",
+    "publicationState": "unknown",
     "requiredSheetTabs": [
       "10_取得ログ",
       "19_日次監視",
@@ -42,11 +42,9 @@
       "26_世界データ取得網"
     ],
     "publishGate": "ローカル監査、Sheet同一run読戻し、許可ファイル確認の全合格後だけ公開",
-    "sheetSyncNote": "主要9タブと鮮度タブの同一run_id、値、数式、管理範囲を照合済み。",
-    "sheetSyncedAt": "2026-12-10T23:26:41.007Z",
-    "sheetReadbackRunId": "KOYA-20261210T232231368Z",
-    "publishedAt": "2026-12-10T23:27:49.600Z",
-    "publicReadbackRunId": "KOYA-20261210T232231368Z"
+    "sheetSyncNote": "主要9タブと鮮度タブの更新対象1719セルを読戻し差異0、式9件とrun_id一致を確認。",
+    "sheetSyncedAt": "2026-12-13T00:39:49.203Z",
+    "sheetReadbackRunId": "KOYA-20261213T003140172Z"
   },
   "modelValidation": {
     "modelVersion": "KOYA-DUAL-TRACK-VALIDATION-1.0",
@@ -2196,14 +2194,14 @@
       "dataState": "unknown",
       "startedAt": "2026-08-26T07:29:01.963Z",
       "horizonDays": 90,
-      "snapshotCount": 29,
-      "maturedPredictionCount": 15,
+      "snapshotCount": 30,
+      "maturedPredictionCount": 18,
       "minimumMaturedPredictions": 20,
       "minimumCalendarDays": 90,
       "counts": {
         "true_positive": 4,
         "false_positive": 0,
-        "false_negative": 11,
+        "false_negative": 14,
         "true_negative": 0
       },
       "falsePositiveRate": null,
@@ -2238,7 +2236,7 @@
         "releaseDate": "2026-12-08",
         "nextReleaseDate": "2026-12-14",
         "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-        "verifiedAt": "2026-12-10T23:22:32.243Z"
+        "verifiedAt": "2026-12-13T00:31:41.333Z"
       },
       "value": 160.55,
       "observationDate": "2026-12-04",
@@ -2247,7 +2245,7 @@
       "dataState": "observed",
       "sourceId": "FRED_DEXJPUS",
       "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "fetchedAt": "2026-12-10T23:22:32.243Z",
+      "fetchedAt": "2026-12-13T00:31:41.333Z",
       "authenticationState": "authenticated",
       "retrievalTransport": "FRED_API_v2",
       "change3m": 2.8441483569278114,
@@ -2258,27 +2256,21 @@
     "officialCrossCheck": {
       "key": "ecbUsdJpyCross",
       "label": "ECBユーロ基準・ドル円交差レート",
-      "value": 161.197605,
+      "value": 161.201479,
       "unit": "円/ドル",
-      "observationDate": "2026-12-10",
+      "observationDate": "2026-12-11",
       "dataState": "observed",
       "sourceId": "ECB_EXR_D_USD_JPY_EUR_SP00_A",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY.EUR.SP00.A?lastNObservations=5&format=csvdata",
-      "fetchedAt": "2026-12-10T23:22:32.627Z",
+      "fetchedAt": "2026-12-13T00:31:41.961Z",
       "authenticationState": "unauthenticated_official_public_api",
       "retrievalTransport": "ECB_SDMX_2_1_CSV",
       "formula": "EUR/JPY ÷ EUR/USD = USD/JPY",
       "referenceOnly": true,
       "executionPrice": false,
-      "eurUsd": 1.0855,
-      "eurJpy": 174.98,
+      "eurUsd": 1.082,
+      "eurJpy": 174.42,
       "history": [
-        {
-          "date": "2026-12-04",
-          "eurUsd": 1.0801,
-          "eurJpy": 173.95,
-          "usdJpy": 161.049903
-        },
         {
           "date": "2026-12-07",
           "eurUsd": 1.0865,
@@ -2302,19 +2294,25 @@
           "eurUsd": 1.0855,
           "eurJpy": 174.98,
           "usdJpy": 161.197605
+        },
+        {
+          "date": "2026-12-11",
+          "eurUsd": 1.082,
+          "eurJpy": 174.42,
+          "usdJpy": 161.201479
         }
       ],
       "comparison": {
         "market": {
-          "value": 161.6,
-          "observationDate": "2026-12-10",
-          "differencePct": -0.249,
+          "value": 161.37,
+          "observationDate": "2026-12-11",
+          "differencePct": -0.104,
           "sameObservationDate": true
         },
         "fred": {
           "value": 160.55,
           "observationDate": "2026-12-04",
-          "differencePct": 0.403,
+          "differencePct": 0.406,
           "sameObservationDate": false
         },
         "verdict": "市場スナップショットとの差は0.5%以内",
@@ -2327,21 +2325,21 @@
       "dataState": "observed_partial",
       "sourceId": "YAHOO_FINANCE_JPY=X",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
-      "fetchedAt": "2026-12-10T23:22:32.626Z",
-      "marketObservedAt": "2026-12-10T23:22:27.000Z",
-      "marketStatus": "open",
+      "fetchedAt": "2026-12-13T00:31:41.959Z",
+      "marketObservedAt": "2026-12-11T21:59:47.000Z",
+      "marketStatus": "closed_or_delayed",
       "latestAvailable": true,
       "isRealtime": false,
       "note": "生成時点の市場スナップショット。TradingViewライブ表示とは更新間隔が異なり、売買・送金の執行価格ではありません。",
       "current": {
-        "value": 161.6,
-        "previousClose": 161.01,
-        "change": 0.59,
-        "changePct": 0.37,
-        "dayHigh": 161.634,
-        "dayLow": 161.517,
-        "direction": "円安・ドル高",
-        "observationDate": "2026-12-10",
+        "value": 161.37,
+        "previousClose": 161.523,
+        "change": -0.153,
+        "changePct": -0.09,
+        "dayHigh": 161.709,
+        "dayLow": 160.956,
+        "direction": "円高・ドル安",
+        "observationDate": "2026-12-11",
         "dataState": "observed_partial",
         "sourceId": "YAHOO_FINANCE_JPY=X"
       },
@@ -2350,13 +2348,13 @@
         "open": 161.091,
         "high": 161.743,
         "low": 160.73,
-        "close": 161.6,
-        "closeChange": 0.509,
+        "close": 161.614,
+        "closeChange": 0.523,
         "closeChangePct": 0.32,
         "peakToTrough": -1.013,
         "peakToTroughPct": -0.63,
-        "currentVsShockHigh": -0.143,
-        "currentVsShockHighPct": -0.09,
+        "currentVsShockHigh": -0.373,
+        "currentVsShockHighPct": -0.23,
         "dataState": "observed_partial",
         "sourceId": "YAHOO_FINANCE_JPY=X"
       },
@@ -2431,11 +2429,11 @@
       },
       "okinawaImpact": {
         "usd200YenBefore": 32349,
-        "usd200YenNow": 32320,
-        "usd200YenChange": -29,
+        "usd200YenNow": 32274,
+        "usd200YenChange": -75,
         "jpy20000UsdBefore": 123.65,
-        "jpy20000UsdNow": 123.76,
-        "jpy20000UsdChangePct": 0.09,
+        "jpy20000UsdNow": 123.94,
+        "jpy20000UsdChangePct": 0.23,
         "dataState": "estimated",
         "formula": "急変セッション高値と現在スナップショットを使った単純換算",
         "read": "円高方向は米軍家族のドル購買力を低下させ、同じ円価格のドル換算額を押し上げます。価格変更ではなく、まず見積表示と転換率を監視します。"
@@ -2468,7 +2466,7 @@
           "releaseDate": "2026-12-08",
           "nextReleaseDate": "2026-12-14",
           "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-          "verifiedAt": "2026-12-10T23:22:32.243Z"
+          "verifiedAt": "2026-12-13T00:31:41.333Z"
         },
         "value": 160.55,
         "observationDate": "2026-12-04",
@@ -2477,7 +2475,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DEXJPUS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-        "fetchedAt": "2026-12-10T23:22:32.243Z",
+        "fetchedAt": "2026-12-13T00:31:41.333Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.8441483569278114,
@@ -2492,20 +2490,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 3.89,
-        "observationDate": "2026-12-09",
+        "value": 4.14,
+        "observationDate": "2026-12-10",
         "previousValue": 3.89,
-        "change": 0,
+        "change": 0.24999999999999956,
         "dataState": "observed",
         "sourceId": "FRED_DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF",
-        "fetchedAt": "2026-12-10T23:22:31.867Z",
+        "fetchedAt": "2026-12-13T00:31:41.049Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 7.162534435261714,
-        "change12m": 0,
-        "change3mPoints": 0.26000000000000023,
-        "change12mPoints": 0
+        "change3m": 14.049586776859503,
+        "change12m": 6.426735218508983,
+        "change3mPoints": 0.5099999999999998,
+        "change12mPoints": 0.24999999999999956
       },
       "treasury2y": {
         "key": "treasury2y",
@@ -2515,19 +2513,19 @@
         "cadence": "日次",
         "releaseSchedule": null,
         "value": 4.78,
-        "observationDate": "2026-12-09",
-        "previousValue": 4.83,
-        "change": -0.04999999999999982,
+        "observationDate": "2026-12-10",
+        "previousValue": 4.78,
+        "change": 0,
         "dataState": "observed",
         "sourceId": "FRED_DGS2",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS2",
-        "fetchedAt": "2026-12-10T23:22:31.796Z",
+        "fetchedAt": "2026-12-13T00:31:40.751Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 7.90067720090295,
-        "change12m": 32.40997229916898,
-        "change3mPoints": 0.35000000000000053,
-        "change12mPoints": 1.1700000000000004
+        "change3m": 4.824561403508776,
+        "change12m": 35.02824858757063,
+        "change3mPoints": 0.22000000000000064,
+        "change12mPoints": 1.2400000000000002
       },
       "treasury10y": {
         "key": "treasury10y",
@@ -2536,26 +2534,26 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": {
-          "observationDate": "2026-12-09",
-          "releaseDate": "2026-12-10",
-          "nextReleaseDate": "2026-12-11",
+          "observationDate": "2026-12-10",
+          "releaseDate": "2026-12-11",
+          "nextReleaseDate": "2026-12-14",
           "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-          "verifiedAt": "2026-12-10T23:22:32.305Z"
+          "verifiedAt": "2026-12-13T00:31:41.298Z"
         },
-        "value": 4.92,
-        "observationDate": "2026-12-09",
-        "previousValue": 5.01,
-        "change": -0.08999999999999986,
+        "value": 4.93,
+        "observationDate": "2026-12-10",
+        "previousValue": 4.92,
+        "change": 0.009999999999999787,
         "dataState": "observed",
         "sourceId": "FRED_DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-        "fetchedAt": "2026-12-10T23:22:32.305Z",
+        "fetchedAt": "2026-12-13T00:31:41.309Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 1.8633540372670732,
-        "change12m": 17.703349282296664,
-        "change3mPoints": 0.08999999999999986,
-        "change12mPoints": 0.7400000000000002
+        "change3m": -0.40404040404041774,
+        "change12m": 19.370460048426153,
+        "change3mPoints": -0.020000000000000462,
+        "change12mPoints": 0.7999999999999998
       },
       "treasury30y": {
         "key": "treasury30y",
@@ -2564,20 +2562,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 5.31,
-        "observationDate": "2026-12-09",
-        "previousValue": 5.38,
-        "change": -0.07000000000000028,
+        "value": 5.3,
+        "observationDate": "2026-12-10",
+        "previousValue": 5.31,
+        "change": -0.009999999999999787,
         "dataState": "observed",
         "sourceId": "FRED_DGS30",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS30",
-        "fetchedAt": "2026-12-10T23:22:32.159Z",
+        "fetchedAt": "2026-12-13T00:31:40.767Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 0.5681818181818121,
-        "change12m": 10.624999999999996,
-        "change3mPoints": 0.02999999999999936,
-        "change12mPoints": 0.5099999999999998
+        "change3m": -1.3035381750465591,
+        "change12m": 10.878661087866103,
+        "change3mPoints": -0.07000000000000028,
+        "change12mPoints": 0.5199999999999996
       },
       "dollarBroad": {
         "key": "dollarBroad",
@@ -2585,7 +2583,13 @@
         "label": "名目実効ドル指数・広義",
         "unit": "指数",
         "cadence": "日次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-12-04",
+          "releaseDate": "2026-12-07",
+          "nextReleaseDate": "2026-12-14",
+          "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
+          "verifiedAt": "2026-12-13T00:31:41.364Z"
+        },
         "value": 124.5892,
         "observationDate": "2026-12-04",
         "previousValue": 124.6154,
@@ -2593,7 +2597,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DTWEXBGS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-        "fetchedAt": "2026-12-10T23:22:31.889Z",
+        "fetchedAt": "2026-12-13T00:31:41.364Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.51861048908644,
@@ -2615,7 +2619,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MMMFFAQ027S",
         "sourceUrl": "https://fred.stlouisfed.org/series/MMMFFAQ027S",
-        "fetchedAt": "2026-12-10T23:22:31.881Z",
+        "fetchedAt": "2026-12-13T00:31:40.745Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.6651523792216785,
@@ -2629,7 +2633,13 @@
         "label": "米国1人当たり実質可処分所得",
         "unit": "2017年連鎖ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-25",
+          "nextReleaseDate": "2026-12-23",
+          "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
+          "verifiedAt": "2026-12-13T00:31:41.447Z"
+        },
         "value": 53790,
         "observationDate": "2026-10-01",
         "previousValue": 53533,
@@ -2637,7 +2647,7 @@
         "dataState": "observed",
         "sourceId": "FRED_A229RX0",
         "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
-        "fetchedAt": "2026-12-10T23:22:31.891Z",
+        "fetchedAt": "2026-12-13T00:31:41.448Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.2777725993176938,
@@ -2659,7 +2669,7 @@
         "dataState": "observed",
         "sourceId": "FRED_UNRATE",
         "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE",
-        "fetchedAt": "2026-12-10T23:22:31.781Z",
+        "fetchedAt": "2026-12-13T00:31:40.719Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -2.4390243902438935,
@@ -2681,7 +2691,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CPIAUCSL",
         "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCSL",
-        "fetchedAt": "2026-12-10T23:22:32.308Z",
+        "fetchedAt": "2026-12-13T00:31:41.292Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.9173048893996727,
@@ -2701,7 +2711,7 @@
           "releaseDate": "2026-11-25",
           "nextReleaseDate": "2026-12-23",
           "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-          "verifiedAt": "2026-12-10T23:22:32.202Z"
+          "verifiedAt": "2026-12-13T00:31:41.382Z"
         },
         "value": 24665.201,
         "observationDate": "2026-07-01",
@@ -2710,7 +2720,7 @@
         "dataState": "observed",
         "sourceId": "FRED_GDPC1",
         "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-        "fetchedAt": "2026-12-10T23:22:32.212Z",
+        "fetchedAt": "2026-12-13T00:31:41.382Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.0537114228603262,
@@ -2726,20 +2736,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 3.65,
-        "observationDate": "2026-12-09",
-        "previousValue": 3.6,
-        "change": 0.04999999999999982,
+        "value": 3.76,
+        "observationDate": "2026-12-10",
+        "previousValue": 3.65,
+        "change": 0.10999999999999988,
         "dataState": "observed",
         "sourceId": "FRED_BAMLH0A0HYM2",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "fetchedAt": "2026-12-10T23:22:31.852Z",
+        "fetchedAt": "2026-12-13T00:31:40.720Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 34.68634686346863,
-        "change12m": 26.29757785467126,
-        "change3mPoints": 0.94,
-        "change12mPoints": 0.7599999999999998
+        "change3m": 39.25925925925924,
+        "change12m": 29.209621993127133,
+        "change3mPoints": 1.0599999999999996,
+        "change12mPoints": 0.8499999999999996
       },
       "sofr": {
         "key": "sofr",
@@ -2748,20 +2758,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 3.91,
-        "observationDate": "2026-12-09",
+        "value": 4.15,
+        "observationDate": "2026-12-10",
         "previousValue": 3.91,
-        "change": 0,
+        "change": 0.2400000000000002,
         "dataState": "observed",
         "sourceId": "FRED_SOFR",
         "sourceUrl": "https://fred.stlouisfed.org/series/SOFR",
-        "fetchedAt": "2026-12-10T23:22:31.790Z",
+        "fetchedAt": "2026-12-13T00:31:40.746Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 7.417582417582413,
-        "change12m": -0.5089058524173073,
-        "change3mPoints": 0.27,
-        "change12mPoints": -0.020000000000000018
+        "change3m": 14.640883977900554,
+        "change12m": 6.410256410256432,
+        "change3mPoints": 0.5300000000000002,
+        "change12mPoints": 0.25000000000000044
       },
       "ciTighteningLarge": {
         "key": "ciTighteningLarge",
@@ -2777,7 +2787,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCILM",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCILM",
-        "fetchedAt": "2026-12-10T23:22:31.789Z",
+        "fetchedAt": "2026-12-13T00:31:40.774Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": null,
@@ -2799,7 +2809,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCIS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCIS",
-        "fetchedAt": "2026-12-10T23:22:31.891Z",
+        "fetchedAt": "2026-12-13T00:31:40.793Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 183.33333333333331,
@@ -2821,7 +2831,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRBLACBS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRBLACBS",
-        "fetchedAt": "2026-12-10T23:22:31.797Z",
+        "fetchedAt": "2026-12-13T00:31:40.847Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.78125,
@@ -2843,7 +2853,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DCOILWTICO",
         "sourceUrl": "https://fred.stlouisfed.org/series/DCOILWTICO",
-        "fetchedAt": "2026-12-10T23:22:31.831Z",
+        "fetchedAt": "2026-12-13T00:31:40.686Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -10.614584439019215,
@@ -2865,7 +2875,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DCOILBRENTEU",
         "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-        "fetchedAt": "2026-12-10T23:22:31.859Z",
+        "fetchedAt": "2026-12-13T00:31:40.783Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -4.485488126649084,
@@ -2880,20 +2890,20 @@
         "unit": "指数",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 20.73,
-        "observationDate": "2026-12-09",
-        "previousValue": 21.83,
-        "change": -1.0999999999999979,
+        "value": 26.23,
+        "observationDate": "2026-12-10",
+        "previousValue": 20.73,
+        "change": 5.5,
         "dataState": "observed",
         "sourceId": "FRED_VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-        "fetchedAt": "2026-12-10T23:22:31.864Z",
+        "fetchedAt": "2026-12-13T00:31:40.730Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 25.941676792223568,
-        "change12m": 22.445363260484342,
-        "change3mPoints": 4.27,
-        "change12mPoints": 3.8000000000000007
+        "change3m": 47.02914798206279,
+        "change12m": 66.3284717818643,
+        "change3mPoints": 8.39,
+        "change12mPoints": 10.46
       },
       "yieldCurve10y3m": {
         "key": "yieldCurve10y3m",
@@ -2902,20 +2912,20 @@
         "unit": "%ポイント",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 0.57,
-        "observationDate": "2026-12-10",
-        "previousValue": 0.54,
-        "change": 0.029999999999999916,
+        "value": 0.51,
+        "observationDate": "2026-12-11",
+        "previousValue": 0.57,
+        "change": -0.05999999999999994,
         "dataState": "observed",
         "sourceId": "FRED_T10Y3M",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y3M",
-        "fetchedAt": "2026-12-10T23:22:31.870Z",
+        "fetchedAt": "2026-12-13T00:31:40.821Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": -40,
-        "change12m": 29.54545454545454,
+        "change3m": -42.69662921348315,
+        "change12m": 6.25,
         "change3mPoints": -0.38,
-        "change12mPoints": 0.12999999999999995
+        "change12mPoints": 0.030000000000000027
       },
       "sahmRule": {
         "key": "sahmRule",
@@ -2931,7 +2941,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SAHMREALTIME",
         "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-        "fetchedAt": "2026-12-10T23:22:31.857Z",
+        "fetchedAt": "2026-12-13T00:31:40.888Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -57.14285714285715,
@@ -2953,7 +2963,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ICSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/ICSA",
-        "fetchedAt": "2026-12-10T23:22:31.775Z",
+        "fetchedAt": "2026-12-13T00:31:41.045Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.763285024154586,
@@ -2975,7 +2985,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CCSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/CCSA",
-        "fetchedAt": "2026-12-10T23:22:31.883Z",
+        "fetchedAt": "2026-12-13T00:31:41.005Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.42253521126761,
@@ -2997,7 +3007,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PAYEMS",
         "sourceUrl": "https://fred.stlouisfed.org/series/PAYEMS",
-        "fetchedAt": "2026-12-10T23:22:32.284Z",
+        "fetchedAt": "2026-12-13T00:31:41.418Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.0886413357809257,
@@ -3016,10 +3026,10 @@
         "observationDate": "2026-10-01",
         "previousValue": 7525,
         "change": 214,
-        "dataState": "observed",
+        "dataState": "stale_observed",
         "sourceId": "FRED_JTSJOL",
         "sourceUrl": "https://fred.stlouisfed.org/series/JTSJOL",
-        "fetchedAt": "2026-12-10T23:22:31.880Z",
+        "fetchedAt": "2026-12-13T00:31:41.519Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.507839127471037,
@@ -3041,7 +3051,7 @@
         "dataState": "observed",
         "sourceId": "FRED_TEMPHELPS",
         "sourceUrl": "https://fred.stlouisfed.org/series/TEMPHELPS",
-        "fetchedAt": "2026-12-10T23:22:32.029Z",
+        "fetchedAt": "2026-12-13T00:31:40.817Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.11539992041385005,
@@ -3055,7 +3065,13 @@
         "label": "米鉱工業生産指数",
         "unit": "指数",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-24",
+          "nextReleaseDate": "2026-12-16",
+          "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
+          "verifiedAt": "2026-12-13T00:31:41.450Z"
+        },
         "value": 102.2421,
         "observationDate": "2026-10-01",
         "previousValue": 102.6785,
@@ -3063,7 +3079,7 @@
         "dataState": "observed",
         "sourceId": "FRED_INDPRO",
         "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
-        "fetchedAt": "2026-12-10T23:22:31.857Z",
+        "fetchedAt": "2026-12-13T00:31:41.450Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.03316759320679541,
@@ -3077,7 +3093,13 @@
         "label": "米実質個人消費支出",
         "unit": "10億連鎖ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-25",
+          "nextReleaseDate": "2026-12-23",
+          "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
+          "verifiedAt": "2026-12-13T00:31:41.452Z"
+        },
         "value": 17003,
         "observationDate": "2026-10-01",
         "previousValue": 17008.8,
@@ -3085,7 +3107,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PCEC96",
         "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
-        "fetchedAt": "2026-12-10T23:22:31.827Z",
+        "fetchedAt": "2026-12-13T00:31:41.452Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.7071951479542316,
@@ -3099,7 +3121,13 @@
         "label": "米小売・飲食サービス売上",
         "unit": "100万ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-17",
+          "nextReleaseDate": "2026-12-16",
+          "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
+          "verifiedAt": "2026-12-13T00:31:41.473Z"
+        },
         "value": 748220,
         "observationDate": "2026-10-01",
         "previousValue": 746637,
@@ -3107,7 +3135,7 @@
         "dataState": "observed",
         "sourceId": "FRED_RSAFS",
         "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
-        "fetchedAt": "2026-12-10T23:22:31.868Z",
+        "fetchedAt": "2026-12-13T00:31:41.473Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.507826253741885,
@@ -3126,7 +3154,7 @@
           "releaseDate": "2026-11-17",
           "nextReleaseDate": "2026-12-16",
           "sourceUrl": "https://fred.stlouisfed.org/series/BUSINV",
-          "verifiedAt": "2026-12-10T23:22:32.298Z"
+          "verifiedAt": "2026-12-13T00:31:41.579Z"
         },
         "value": 2873438,
         "observationDate": "2026-09-01",
@@ -3135,7 +3163,7 @@
         "dataState": "observed",
         "sourceId": "FRED_BUSINV",
         "sourceUrl": "https://fred.stlouisfed.org/series/BUSINV",
-        "fetchedAt": "2026-12-10T23:22:32.298Z",
+        "fetchedAt": "2026-12-13T00:31:41.579Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.741342327790174,
@@ -3154,7 +3182,7 @@
           "releaseDate": "2026-11-17",
           "nextReleaseDate": "2026-12-16",
           "sourceUrl": "https://fred.stlouisfed.org/series/ISRATIO",
-          "verifiedAt": "2026-12-10T23:22:32.265Z"
+          "verifiedAt": "2026-12-13T00:31:41.576Z"
         },
         "value": 1.33,
         "observationDate": "2026-09-01",
@@ -3163,7 +3191,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ISRATIO",
         "sourceUrl": "https://fred.stlouisfed.org/series/ISRATIO",
-        "fetchedAt": "2026-12-10T23:22:32.265Z",
+        "fetchedAt": "2026-12-13T00:31:41.577Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -1.4814814814814836,
@@ -3177,7 +3205,13 @@
         "label": "米住宅着工件数",
         "unit": "千戸・年率",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-18",
+          "nextReleaseDate": "2026-12-17",
+          "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
+          "verifiedAt": "2026-12-13T00:31:41.460Z"
+        },
         "value": 1309,
         "observationDate": "2026-10-01",
         "previousValue": 1191,
@@ -3185,7 +3219,7 @@
         "dataState": "observed",
         "sourceId": "FRED_HOUST",
         "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
-        "fetchedAt": "2026-12-10T23:22:31.791Z",
+        "fetchedAt": "2026-12-13T00:31:41.460Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -4.382761139517899,
@@ -3207,7 +3241,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MORTGAGE30US",
         "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-        "fetchedAt": "2026-12-10T23:22:31.847Z",
+        "fetchedAt": "2026-12-13T00:31:40.752Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 6.952662721893499,
@@ -3229,7 +3263,7 @@
         "dataState": "observed",
         "sourceId": "FRED_NFCI",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
-        "fetchedAt": "2026-12-10T23:22:31.830Z",
+        "fetchedAt": "2026-12-13T00:31:40.817Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -21.561338289962826,
@@ -3251,7 +3285,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PB0000031Q225SBEA",
         "sourceUrl": "https://fred.stlouisfed.org/series/PB0000031Q225SBEA",
-        "fetchedAt": "2026-12-10T23:22:31.816Z",
+        "fetchedAt": "2026-12-13T00:31:40.843Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 26.086956521739136,
@@ -3266,19 +3300,19 @@
         "unit": "指数",
         "sourceId": "YAHOO_FINANCE_^GSPC",
         "sourceUrl": "https://finance.yahoo.com/quote/%5EGSPC/",
-        "value": 7046.56982421875,
-        "observationDate": "2026-12-10",
-        "previousValue": 7258.06982421875,
-        "change": -211.5,
+        "value": 7066.169921875,
+        "observationDate": "2026-12-11",
+        "previousValue": 7046.56982421875,
+        "change": 19.60009765625,
         "cadence": "日次",
         "dataState": "observed_partial",
-        "fetchedAt": "2026-12-10T23:22:32.308Z",
+        "fetchedAt": "2026-12-13T00:31:41.579Z",
         "retrievalMethod": "market_snapshot",
         "note": "市場配信の生成時スナップショット。公式統計ではなく、終値訂正・配信遅延の可能性があります。",
-        "change3m": -7.180609837969376,
-        "change12m": 2.3217231576949438,
-        "change3mPoints": -545.13037109375,
-        "change12mPoints": 159.8896484375
+        "change3m": -7.71596713196031,
+        "change12m": 2.3934201112157716,
+        "change3mPoints": -590.81005859375,
+        "change12mPoints": 165.169921875
       },
       "gold": {
         "key": "gold",
@@ -3287,54 +3321,54 @@
         "unit": "ドル/トロイオンス",
         "sourceId": "YAHOO_FINANCE_GC=F",
         "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
-        "value": 3709.800048828125,
-        "observationDate": "2026-12-10",
-        "previousValue": 3801.800048828125,
-        "change": -92,
+        "value": 3743.699951171875,
+        "observationDate": "2026-12-11",
+        "previousValue": 3745.800048828125,
+        "change": -2.10009765625,
         "cadence": "日次",
         "dataState": "observed_partial",
-        "fetchedAt": "2026-12-10T23:22:32.309Z",
+        "fetchedAt": "2026-12-13T00:31:41.579Z",
         "retrievalMethod": "market_snapshot",
         "note": "市場配信の生成時スナップショット。公式統計ではなく、終値訂正・配信遅延の可能性があります。",
-        "change3m": -15.826011089999614,
-        "change12m": -12.187850561696202,
-        "change3mPoints": -697.499755859375,
-        "change12mPoints": -514.900146484375
+        "change3m": -15.08766281625622,
+        "change12m": -13.199630160633546,
+        "change3mPoints": -665.199951171875,
+        "change12mPoints": -569.300048828125
       }
     },
     "treasuryDebt": {
       "key": "federalDebt",
       "label": "米国連邦債務残高",
-      "value": 40789040836956.48,
+      "value": 40806765587446.26,
       "unit": "ドル",
-      "observationDate": "2026-12-09",
+      "observationDate": "2026-12-10",
       "dataState": "observed",
       "sourceId": "UST_DEBT_TO_PENNY",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "fetchedAt": "2026-12-10T23:22:33.257Z"
+      "fetchedAt": "2026-12-13T00:31:42.433Z"
     },
     "yieldCurve": [
       {
         "tenor": "2年",
         "value": 4.78,
-        "date": "2026-12-09"
+        "date": "2026-12-10"
       },
       {
         "tenor": "10年",
-        "value": 4.92,
-        "date": "2026-12-09"
+        "value": 4.93,
+        "date": "2026-12-10"
       },
       {
         "tenor": "30年",
-        "value": 5.31,
-        "date": "2026-12-09"
+        "value": 5.3,
+        "date": "2026-12-10"
       }
     ]
   },
   "dataCollectionArchitecture": {
     "dataState": "observed_partial",
     "strategy": "multi_source_verification",
-    "generatedAt": "2026-12-10T23:22:31.368Z",
+    "generatedAt": "2026-12-13T00:31:40.172Z",
     "conclusion": "有料市場APIだけに依存せず、公式公開API・中央銀行基準値・市場スナップショット・一次情報を分離し、同じ指標を複数経路で照合する。",
     "lanes": [
       {
@@ -7186,7 +7220,7 @@
   },
   "geopoliticalEvents": {
     "dataState": "observed_partial",
-    "verifiedAt": "2026-12-10T23:22:35.284Z",
+    "verifiedAt": "2026-12-13T00:31:47.594Z",
     "automatedFeeds": {
       "reliefWeb": {
         "dataState": "blocked_or_failed",
@@ -7494,7 +7528,7 @@
   },
   "lifeImpact": {
     "dataState": "estimated",
-    "score": 60.3,
+    "score": 61.8,
     "state": "yellow",
     "label": "注意",
     "formula": "ドル円30% + 原油25% + 米金利・信用・VIX20% + 沖縄近接・紅海・世界紛争25%。各成分を0–100に正規化し、取得できた成分だけで再加重",
@@ -7526,7 +7560,7 @@
       {
         "key": "finance",
         "label": "金利・信用不安",
-        "score": 43.9,
+        "score": 51.1,
         "state": "yellow",
         "dataState": "estimated",
         "sourceIds": [
@@ -7559,7 +7593,7 @@
   },
   "privateCredit": {
     "dataState": "estimated",
-    "score": 52.7,
+    "score": 54.2,
     "state": "yellow",
     "label": "警戒",
     "conclusion": "即時のシステム危機とは断定しない。一方、デフォルト率の上昇、半流動型ファンドの解約超過、銀行・保険との連結、非公開評価の遅れが同時に進む局面を警戒する。",
@@ -7569,7 +7603,7 @@
       {
         "key": "borrower",
         "label": "借り手返済力",
-        "score": 38.3,
+        "score": 39.9,
         "state": "yellow",
         "dataState": "estimated",
         "sourceIds": [
@@ -7605,8 +7639,8 @@
       {
         "key": "market",
         "label": "公開市場代理",
-        "score": 29.6,
-        "state": "green",
+        "score": 36.8,
+        "state": "yellow",
         "dataState": "estimated",
         "sourceIds": [
           "FRED_BAMLH0A0HYM2",
@@ -7631,7 +7665,7 @@
     "regionImpacts": [
       {
         "region": "米国経済",
-        "score": 67.2,
+        "score": 69,
         "state": "yellow",
         "dataState": "estimated",
         "channels": [
@@ -7643,7 +7677,7 @@
       },
       {
         "region": "世界経済",
-        "score": 54.7,
+        "score": 56.2,
         "state": "yellow",
         "dataState": "estimated",
         "channels": [
@@ -7655,7 +7689,7 @@
       },
       {
         "region": "日本経済",
-        "score": 44.1,
+        "score": 45.3,
         "state": "yellow",
         "dataState": "estimated",
         "channels": [
@@ -7667,7 +7701,7 @@
       },
       {
         "region": "沖縄・koya",
-        "score": 31,
+        "score": 31.8,
         "state": "green",
         "dataState": "estimated",
         "channels": [
@@ -7799,20 +7833,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 3.91,
-        "observationDate": "2026-12-09",
+        "value": 4.15,
+        "observationDate": "2026-12-10",
         "previousValue": 3.91,
-        "change": 0,
+        "change": 0.2400000000000002,
         "dataState": "observed",
         "sourceId": "FRED_SOFR",
         "sourceUrl": "https://fred.stlouisfed.org/series/SOFR",
-        "fetchedAt": "2026-12-10T23:22:31.790Z",
+        "fetchedAt": "2026-12-13T00:31:40.746Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 7.417582417582413,
-        "change12m": -0.5089058524173073,
-        "change3mPoints": 0.27,
-        "change12mPoints": -0.020000000000000018
+        "change3m": 14.640883977900554,
+        "change12m": 6.410256410256432,
+        "change3mPoints": 0.5300000000000002,
+        "change12mPoints": 0.25000000000000044
       },
       {
         "key": "ciTighteningLarge",
@@ -7828,7 +7862,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCILM",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCILM",
-        "fetchedAt": "2026-12-10T23:22:31.789Z",
+        "fetchedAt": "2026-12-13T00:31:40.774Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": null,
@@ -7850,7 +7884,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCIS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCIS",
-        "fetchedAt": "2026-12-10T23:22:31.891Z",
+        "fetchedAt": "2026-12-13T00:31:40.793Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 183.33333333333331,
@@ -7872,7 +7906,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRBLACBS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRBLACBS",
-        "fetchedAt": "2026-12-10T23:22:31.797Z",
+        "fetchedAt": "2026-12-13T00:31:40.847Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.78125,
@@ -7939,7 +7973,7 @@
   },
   "capitalFlow": {
     "dataState": "estimated",
-    "score": 62.7,
+    "score": 63.2,
     "state": "yellow",
     "label": "資金再配分を警戒",
     "conclusion": "米国向け民間資金の純流入と公的部門の純流出が併存。対内証券投資は直近週が買越し、4週累計は売越し。",
@@ -7997,7 +8031,7 @@
     "formula": "ドル吸引28% + 円キャリー17% + 米国債パラドクス20% + 日本再配分15% + 供給網日本捕捉8% + 家計実質圧力12%。0〜100の実験推定で、方向と善悪は別判定",
     "warning": "指数は投資助言・為替予測ではありません。COFERの比率変化には為替評価、TICにはカストディ経由、MOF週次には大幅な反転があり、単月・単週を構造変化と断定しません。",
     "derived": {
-      "carrySpread": 2.6,
+      "carrySpread": 2.9,
       "dollarBroadChange12m": 3.2,
       "realDisposableIncomePcChange12m": 1.4,
       "moneyMarketAssetsChange12m": 7.9
@@ -8006,7 +8040,7 @@
       {
         "key": "dollar_magnet",
         "label": "ドル資産吸引力",
-        "score": 64.9,
+        "score": 65.4,
         "state": "yellow",
         "direction": "民間流入・公的流出",
         "read": "外貨準備のドル比率56.70%は前期57.18%から低下。ドル建て保有額はほぼ横ばい。9月TICは民間純流入・公的純流出。",
@@ -8021,9 +8055,9 @@
       {
         "key": "carry",
         "label": "ドル買い・円売りキャリー",
-        "score": 60.2,
+        "score": 62.7,
         "state": "yellow",
-        "direction": "短期金利差 2.64ポイント",
+        "direction": "短期金利差 2.89ポイント",
         "read": "米実効FF金利と日銀誘導水準の差。政策中点同士の比較や市場で取引可能な利回りとは別。",
         "sourceIds": [
           "FRB_FOMC_2026_12_09",
@@ -8051,7 +8085,7 @@
       {
         "key": "japan_reallocation",
         "label": "日本への資金再配分",
-        "score": 56.6,
+        "score": 56.2,
         "state": "yellow",
         "direction": "週次買越し・4週売越し",
         "read": "直近週の対内証券投資は720億円、4週累計は-26,872億円。直近週の中長期債は買越し、短期債は売越し。",
@@ -8312,7 +8346,13 @@
         "label": "名目実効ドル指数・広義",
         "unit": "指数",
         "cadence": "日次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-12-04",
+          "releaseDate": "2026-12-07",
+          "nextReleaseDate": "2026-12-14",
+          "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
+          "verifiedAt": "2026-12-13T00:31:41.364Z"
+        },
         "value": 124.5892,
         "observationDate": "2026-12-04",
         "previousValue": 124.6154,
@@ -8320,7 +8360,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DTWEXBGS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-        "fetchedAt": "2026-12-10T23:22:31.889Z",
+        "fetchedAt": "2026-12-13T00:31:41.364Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.51861048908644,
@@ -8342,7 +8382,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MMMFFAQ027S",
         "sourceUrl": "https://fred.stlouisfed.org/series/MMMFFAQ027S",
-        "fetchedAt": "2026-12-10T23:22:31.881Z",
+        "fetchedAt": "2026-12-13T00:31:40.745Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.6651523792216785,
@@ -8356,7 +8396,13 @@
         "label": "米国1人当たり実質可処分所得",
         "unit": "2017年連鎖ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-25",
+          "nextReleaseDate": "2026-12-23",
+          "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
+          "verifiedAt": "2026-12-13T00:31:41.447Z"
+        },
         "value": 53790,
         "observationDate": "2026-10-01",
         "previousValue": 53533,
@@ -8364,7 +8410,7 @@
         "dataState": "observed",
         "sourceId": "FRED_A229RX0",
         "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
-        "fetchedAt": "2026-12-10T23:22:31.891Z",
+        "fetchedAt": "2026-12-13T00:31:41.448Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.2777725993176938,
@@ -8713,7 +8759,7 @@
   "policyCredibility": {
     "dataState": "estimated",
     "analysisType": "strategic_interpretation",
-    "score": 50.7,
+    "score": 52,
     "state": "yellow",
     "label": "制約衝突を警戒",
     "conclusion": "再産業化にはドル競争力と供給能力、物価安定にはエネルギーと通貨、国債安定には長期金利と信用の確認が必要です。3目標の同時達成の難しさを監視しますが、危機の発生確率や政策意図を示す点数ではありません。",
@@ -8748,7 +8794,7 @@
       {
         "key": "bonds",
         "label": "国債・金融安定の圧力",
-        "score": 57.7,
+        "score": 60.9,
         "state": "yellow",
         "dataState": "estimated",
         "tension": "30年金利、国債吸収、HY、VIXを統合。債務総額だけでは金融危機を断定しない。",
@@ -8764,8 +8810,8 @@
       {
         "key": "carry_unwind",
         "label": "円キャリー巻き戻し",
-        "score": 32.8,
-        "state": "green",
+        "score": 39.6,
+        "state": "yellow",
         "dataState": "estimated",
         "confirm": "円高急変・高い金利差・VIX上昇が同時進行",
         "counter": "ドル円が安定し、VIXと信用スプレッドが低位",
@@ -8778,7 +8824,7 @@
       {
         "key": "yield_equity",
         "label": "長期金利×株価ストレス",
-        "score": 73.3,
+        "score": 74.1,
         "state": "red",
         "dataState": "estimated",
         "confirm": "30年金利上昇と株価下落の同時進行",
@@ -8819,7 +8865,7 @@
       {
         "key": "contained",
         "label": "流動性ショックの封じ込め",
-        "score": 73.8,
+        "score": 66.3,
         "state": "green",
         "dataState": "estimated",
         "read": "VIX・HY・NFCIが落ち着けば、急変が実体信用へ広がらない反証になります。"
@@ -8827,7 +8873,7 @@
       {
         "key": "systemic",
         "label": "信用・雇用への波及",
-        "score": 28.4,
+        "score": 30.8,
         "state": "green",
         "dataState": "estimated",
         "read": "金融、雇用、世界資金、米景気の複数レーン悪化で、2007年型の波及仮説を強めます。"
@@ -8837,7 +8883,7 @@
       "title": "The U.S. Is Now Buying Yen",
       "channel": "Andrei Jikh",
       "publishedAt": "2026-08-06",
-      "reviewedAt": "2026-12-10T23:22:31.368Z",
+      "reviewedAt": "2026-12-13T00:31:40.172Z",
       "url": "https://youtu.be/dlaVKt9-Tfg",
       "dataState": "observed_partial",
       "role": "二次解説・仮説形成",
@@ -8884,11 +8930,11 @@
   "fundamentalOutlook": {
     "dataState": "estimated",
     "modelVersion": "KOYA-US-GLOBAL-FUNDAMENTALS-1.0",
-    "score": 22.7,
+    "score": 24,
     "state": "green",
     "label": "拡大・軟着陸域",
     "conclusion": "現在は急収縮を示す一斉悪化ではない。ただし金利曲線、雇用、信用の先行指標が上向けば3〜12か月の圧力が変化する。",
-    "dataCoverage": 100,
+    "dataCoverage": 97.7,
     "dataCoverageLabel": "高",
     "formula": "雇用25% + 需要20% + 生産15% + 住宅10% + 金融15% + 金利曲線15%。0〜100は低下圧力で、景気後退確率ではない。",
     "warning": "シナリオ比率は信号の相対ウェイトであり確率ではありません。閾値は運用初版で、過去局面のバックテストと改定データの検証が今後必要です。",
@@ -8901,13 +8947,13 @@
       "dataState": "observed",
       "sourceId": "FRED_GDPC1",
       "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-      "fetchedAt": "2026-12-10T23:22:32.212Z",
+      "fetchedAt": "2026-12-13T00:31:41.382Z",
       "releaseSchedule": {
         "observationDate": "2026-07-01",
         "releaseDate": "2026-11-25",
         "nextReleaseDate": "2026-12-23",
         "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-        "verifiedAt": "2026-12-10T23:22:32.202Z"
+        "verifiedAt": "2026-12-13T00:31:41.382Z"
       },
       "note": "BEA公表の実質GDP水準から計算：4.3%（前期比年率）。次回公表（米国現地日付）：2026-12-23"
     },
@@ -8921,13 +8967,13 @@
         "dataState": "observed",
         "sourceId": "FRED_GDPC1",
         "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-        "fetchedAt": "2026-12-10T23:22:32.212Z",
+        "fetchedAt": "2026-12-13T00:31:41.382Z",
         "releaseSchedule": {
           "observationDate": "2026-07-01",
           "releaseDate": "2026-11-25",
           "nextReleaseDate": "2026-12-23",
           "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-          "verifiedAt": "2026-12-10T23:22:32.202Z"
+          "verifiedAt": "2026-12-13T00:31:41.382Z"
         },
         "note": "BEA公表の実質GDP水準から計算：4.3%（前期比年率）。次回公表（米国現地日付）：2026-12-23"
       },
@@ -8941,7 +8987,7 @@
         "dataState": "estimated",
         "sourceId": "ATLANTA_FED_GDPNOW",
         "sourceUrl": "https://www.atlantafed.org/research-and-data/data/gdpnow",
-        "fetchedAt": "2026-12-10T23:22:35.277Z",
+        "fetchedAt": "2026-12-13T00:31:47.589Z",
         "releaseSchedule": {
           "releaseDate": "2026-12-09",
           "nextReleaseDate": "2026-12-16"
@@ -9012,7 +9058,7 @@
       {
         "key": "finance",
         "label": "金融・信用",
-        "score": 31.9,
+        "score": 36.7,
         "weight": 0.15,
         "read": "NFCI、HYスプレッド、VIX、プライベートクレジットを統合。",
         "sourceIds": [
@@ -9021,13 +9067,13 @@
           "FRED_VIXCLS",
           "KOYA_PC_INDEX"
         ],
-        "state": "green",
+        "state": "yellow",
         "dataState": "estimated"
       },
       {
         "key": "curve",
         "label": "金利曲線・政策",
-        "score": 14.1,
+        "score": 18,
         "weight": 0.15,
         "read": "10年－3か月金利差と実質政策金利を統合。12か月先の先行警戒に使用。",
         "sourceIds": [
@@ -9052,7 +9098,7 @@
       {
         "horizon": "3か月",
         "months": 3,
-        "score": 22.9,
+        "score": 24.5,
         "formula": "先行55% + 現在45%",
         "state": "green",
         "label": "拡大・軟着陸域",
@@ -9061,7 +9107,7 @@
       {
         "horizon": "6か月",
         "months": 6,
-        "score": 23.8,
+        "score": 25.6,
         "formula": "先行65% + 現在35%",
         "state": "green",
         "label": "拡大・軟着陸域",
@@ -9070,7 +9116,7 @@
       {
         "horizon": "12か月",
         "months": 12,
-        "score": 17.9,
+        "score": 20.6,
         "formula": "金利曲線40% + 金融25% + 雇用20% + 需要15%",
         "state": "green",
         "label": "拡大・軟着陸域",
@@ -9081,7 +9127,7 @@
       {
         "key": "dollar",
         "label": "ドル資金調達",
-        "score": 41.5,
+        "score": 43.8,
         "direction": "ドル高・高金利・流動性",
         "read": "新興国、輸入企業、ドル建て債務の返済負担へ伝播。",
         "action": "ドル資金・為替ヘッジ・輸入原価を再計算",
@@ -9091,7 +9137,7 @@
       {
         "key": "trade",
         "label": "世界貿易・輸出",
-        "score": 33.4,
+        "score": 34,
         "direction": "米需要→世界輸出",
         "read": "米家計需要と企業投資の低下がアジア・欧州の輸出、生産へ波及。",
         "action": "輸出依存国と沖縄物流の需要変化を確認",
@@ -9101,7 +9147,7 @@
       {
         "key": "credit",
         "label": "信用・資産価格",
-        "score": 35.8,
+        "score": 38.8,
         "direction": "信用収縮→投資減",
         "read": "銀行、HY、プライベートクレジット、株式評価を通じ設備投資へ波及。",
         "action": "借換え・延滞・解約・銀行連結を同時監視",
@@ -9111,7 +9157,7 @@
       {
         "key": "commodities",
         "label": "資源・海運",
-        "score": 38.9,
+        "score": 43.4,
         "direction": "需要減と供給ショック",
         "read": "景気低下は需要を弱めるが、軍事・供給制約は原油と運賃を逆方向へ押し上げ得る。",
         "action": "需要要因と地政学供給要因を分離",
@@ -9121,7 +9167,7 @@
       {
         "key": "japan",
         "label": "日本経済",
-        "score": 38,
+        "score": 39.7,
         "direction": "輸出・円・金利",
         "read": "米需要、ドル円、米金利、海外投資家の株式・債券配分を通じて伝播。",
         "action": "株式・債券・為替を資産別に確認",
@@ -9131,11 +9177,11 @@
       {
         "key": "okinawa",
         "label": "沖縄・koya",
-        "score": 34.5,
+        "score": 36.8,
         "direction": "ドル購買力・物流・心理",
         "read": "米軍家族のドル購買力、予約心理、燃料・物流費、価格転換へ時間差で伝播。",
         "action": "予約、客単価、キャンセル、米軍顧客比率を確認",
-        "state": "green",
+        "state": "yellow",
         "dataState": "estimated"
       }
     ],
@@ -9143,17 +9189,17 @@
       {
         "key": "soft_landing",
         "label": "拡大・軟着陸",
-        "value": 77.285,
+        "value": 75.98,
         "read": "実質需要が維持され、金融環境の急激な引締まりがない。",
-        "weight": 56.7,
+        "weight": 55.5,
         "dataState": "estimated"
       },
       {
         "key": "slowdown",
         "label": "減速",
-        "value": 59.07249999999999,
+        "value": 61.03,
         "read": "雇用・需要は鈍化するが、信用収縮と連鎖的失業は限定。",
-        "weight": 43.3,
+        "weight": 44.5,
         "dataState": "estimated"
       },
       {
@@ -9176,7 +9222,7 @@
         {
           "key": "regime",
           "label": "通貨制度・信認",
-          "score": 56.7,
+          "score": 57.1,
           "sourceIds": [
             "FRED_CPIAUCSL",
             "FRED_DTWEXBGS",
@@ -9200,7 +9246,7 @@
         {
           "key": "policy",
           "label": "政策引締め",
-          "score": 23.1,
+          "score": 28.1,
           "sourceIds": [
             "FRED_DFF",
             "FRED_CPIAUCSL"
@@ -9212,7 +9258,7 @@
         {
           "key": "curve",
           "label": "逆イールド・金利曲線",
-          "score": 14.1,
+          "score": 18,
           "sourceIds": [
             "FRED_T10Y3M"
           ],
@@ -9273,32 +9319,32 @@
         {
           "key": "credit",
           "label": "銀行・信用ストレス",
-          "score": 31.9,
+          "score": 36.7,
           "sourceIds": [
             "FRED_NFCI",
             "FRED_BAMLH0A0HYM2",
             "KOYA_PC_INDEX"
           ],
           "read": "金融環境、HY、VIX、プライベートクレジットの複合信号。",
-          "state": "green",
+          "state": "yellow",
           "dataState": "estimated"
         },
         {
           "key": "market",
           "label": "市場ボラティリティ",
-          "score": 29.2,
+          "score": 39,
           "sourceIds": [
             "FRED_VIXCLS",
             "FRED_BAMLH0A0HYM2"
           ],
           "read": "VIXとハイイールドスプレッドの同時上昇を監視。",
-          "state": "green",
+          "state": "yellow",
           "dataState": "estimated"
         },
         {
           "key": "dollar",
           "label": "ドル資金圧力",
-          "score": 51.4,
+          "score": 52.6,
           "sourceIds": [
             "FRED_DTWEXBGS",
             "FRED_DFF",
@@ -9335,7 +9381,7 @@
         {
           "key": "trade",
           "label": "貿易・外需低下",
-          "score": 33.4,
+          "score": 34,
           "sourceIds": [
             "FRB_G17_2026_M07",
             "FRED_DTWEXBGS"
@@ -9405,7 +9451,7 @@
         {
           "key": "nbfi",
           "label": "非銀行・プライベート信用",
-          "score": 65.1,
+          "score": 65.7,
           "sourceIds": [
             "FSB_PRIVATE_CREDIT_2026_05",
             "FRB_FSR_2026_05_FUNDING",
@@ -9463,15 +9509,15 @@
           }
         ],
         "current": {
-          "score": 22.7,
+          "score": 24,
           "state": "green",
           "zoneLabel": "安定・低圧力",
-          "distanceToDanger": 47.3,
-          "positionPercent": 22.7
+          "distanceToDanger": 46,
+          "positionPercent": 24
         },
         "counts": {
-          "green": 8,
-          "yellow": 11,
+          "green": 6,
+          "yellow": 13,
           "red": 2,
           "unknown": 0
         },
@@ -9534,7 +9580,7 @@
           {
             "key": "nbfi",
             "label": "非銀行・プライベート信用",
-            "score": 65.1,
+            "score": 65.7,
             "sourceIds": [
               "FSB_PRIVATE_CREDIT_2026_05",
               "FRB_FSR_2026_05_FUNDING",
@@ -9545,10 +9591,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 4.9,
-            "distanceToAttention": -30.1,
-            "positionPercent": 65.1,
-            "positionText": "危険線まで 4.9pt"
+            "distanceToDanger": 4.3,
+            "distanceToAttention": -30.7,
+            "positionPercent": 65.7,
+            "positionText": "危険線まで 4.3pt"
           },
           {
             "key": "digitalDollar",
@@ -9591,7 +9637,7 @@
           {
             "key": "dollar",
             "label": "ドル資金圧力",
-            "score": 51.4,
+            "score": 52.6,
             "sourceIds": [
               "FRED_DTWEXBGS",
               "FRED_DFF",
@@ -9602,10 +9648,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 18.6,
-            "distanceToAttention": -16.4,
-            "positionPercent": 51.4,
-            "positionText": "危険線まで 18.6pt"
+            "distanceToDanger": 17.4,
+            "distanceToAttention": -17.6,
+            "positionPercent": 52.6,
+            "positionText": "危険線まで 17.4pt"
           },
           {
             "key": "inflation",
@@ -9682,7 +9728,7 @@
           {
             "key": "nbfi",
             "label": "非銀行・プライベート信用",
-            "score": 65.1,
+            "score": 65.7,
             "sourceIds": [
               "FSB_PRIVATE_CREDIT_2026_05",
               "FRB_FSR_2026_05_FUNDING",
@@ -9693,10 +9739,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 4.9,
-            "distanceToAttention": -30.1,
-            "positionPercent": 65.1,
-            "positionText": "危険線まで 4.9pt"
+            "distanceToDanger": 4.3,
+            "distanceToAttention": -30.7,
+            "positionPercent": 65.7,
+            "positionText": "危険線まで 4.3pt"
           },
           {
             "key": "digitalDollar",
@@ -9756,7 +9802,7 @@
           {
             "key": "regime",
             "label": "通貨制度・信認",
-            "score": 56.7,
+            "score": 57.1,
             "sourceIds": [
               "FRED_CPIAUCSL",
               "FRED_DTWEXBGS",
@@ -9767,10 +9813,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 13.3,
-            "distanceToAttention": -21.7,
-            "positionPercent": 56.7,
-            "positionText": "危険線まで 13.3pt"
+            "distanceToDanger": 12.9,
+            "distanceToAttention": -22.1,
+            "positionPercent": 57.1,
+            "positionText": "危険線まで 12.9pt"
           },
           {
             "key": "fiscal",
@@ -9792,7 +9838,7 @@
           {
             "key": "dollar",
             "label": "ドル資金圧力",
-            "score": 51.4,
+            "score": 52.6,
             "sourceIds": [
               "FRED_DTWEXBGS",
               "FRED_DFF",
@@ -9803,10 +9849,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 18.6,
-            "distanceToAttention": -16.4,
-            "positionPercent": 51.4,
-            "positionText": "危険線まで 18.6pt"
+            "distanceToDanger": 17.4,
+            "distanceToAttention": -17.6,
+            "positionPercent": 52.6,
+            "positionText": "危険線まで 17.4pt"
           },
           {
             "key": "inflation",
@@ -9845,6 +9891,43 @@
             "positionText": "危険線まで 30.8pt"
           },
           {
+            "key": "market",
+            "label": "市場ボラティリティ",
+            "score": 39,
+            "sourceIds": [
+              "FRED_VIXCLS",
+              "FRED_BAMLH0A0HYM2"
+            ],
+            "read": "VIXとハイイールドスプレッドの同時上昇を監視。",
+            "state": "yellow",
+            "dataState": "estimated",
+            "zone": "yellow",
+            "zoneLabel": "中間・注意",
+            "distanceToDanger": 31,
+            "distanceToAttention": -4,
+            "positionPercent": 39,
+            "positionText": "危険線まで 31.0pt"
+          },
+          {
+            "key": "credit",
+            "label": "銀行・信用ストレス",
+            "score": 36.7,
+            "sourceIds": [
+              "FRED_NFCI",
+              "FRED_BAMLH0A0HYM2",
+              "KOYA_PC_INDEX"
+            ],
+            "read": "金融環境、HY、VIX、プライベートクレジットの複合信号。",
+            "state": "yellow",
+            "dataState": "estimated",
+            "zone": "yellow",
+            "zoneLabel": "中間・注意",
+            "distanceToDanger": 33.3,
+            "distanceToAttention": -1.7,
+            "positionPercent": 36.7,
+            "positionText": "危険線まで 33.3pt"
+          },
+          {
             "key": "protectionism",
             "label": "関税・保護主義",
             "score": 36,
@@ -9864,7 +9947,7 @@
           {
             "key": "trade",
             "label": "貿易・外需低下",
-            "score": 33.4,
+            "score": 34,
             "sourceIds": [
               "FRB_G17_2026_M07",
               "FRED_DTWEXBGS"
@@ -9874,29 +9957,10 @@
             "dataState": "estimated",
             "zone": "green",
             "zoneLabel": "安定・低圧力",
-            "distanceToDanger": 36.6,
-            "distanceToAttention": 1.6,
-            "positionPercent": 33.4,
-            "positionText": "注意線まで 1.6pt"
-          },
-          {
-            "key": "credit",
-            "label": "銀行・信用ストレス",
-            "score": 31.9,
-            "sourceIds": [
-              "FRED_NFCI",
-              "FRED_BAMLH0A0HYM2",
-              "KOYA_PC_INDEX"
-            ],
-            "read": "金融環境、HY、VIX、プライベートクレジットの複合信号。",
-            "state": "green",
-            "dataState": "estimated",
-            "zone": "green",
-            "zoneLabel": "安定・低圧力",
-            "distanceToDanger": 38.1,
-            "distanceToAttention": 3.1,
-            "positionPercent": 31.9,
-            "positionText": "注意線まで 3.1pt"
+            "distanceToDanger": 36,
+            "distanceToAttention": 1,
+            "positionPercent": 34,
+            "positionText": "注意線まで 1.0pt"
           },
           {
             "key": "production",
@@ -9917,27 +9981,9 @@
             "positionText": "注意線まで 4.9pt"
           },
           {
-            "key": "market",
-            "label": "市場ボラティリティ",
-            "score": 29.2,
-            "sourceIds": [
-              "FRED_VIXCLS",
-              "FRED_BAMLH0A0HYM2"
-            ],
-            "read": "VIXとハイイールドスプレッドの同時上昇を監視。",
-            "state": "green",
-            "dataState": "estimated",
-            "zone": "green",
-            "zoneLabel": "安定・低圧力",
-            "distanceToDanger": 40.8,
-            "distanceToAttention": 5.8,
-            "positionPercent": 29.2,
-            "positionText": "注意線まで 5.8pt"
-          },
-          {
             "key": "policy",
             "label": "政策引締め",
-            "score": 23.1,
+            "score": 28.1,
             "sourceIds": [
               "FRED_DFF",
               "FRED_CPIAUCSL"
@@ -9947,10 +9993,10 @@
             "dataState": "estimated",
             "zone": "green",
             "zoneLabel": "安定・低圧力",
-            "distanceToDanger": 46.9,
-            "distanceToAttention": 11.9,
-            "positionPercent": 23.1,
-            "positionText": "注意線まで 11.9pt"
+            "distanceToDanger": 41.9,
+            "distanceToAttention": 6.9,
+            "positionPercent": 28.1,
+            "positionText": "注意線まで 6.9pt"
           },
           {
             "key": "demand",
@@ -9974,7 +10020,7 @@
           {
             "key": "curve",
             "label": "逆イールド・金利曲線",
-            "score": 14.1,
+            "score": 18,
             "sourceIds": [
               "FRED_T10Y3M"
             ],
@@ -9983,10 +10029,10 @@
             "dataState": "estimated",
             "zone": "green",
             "zoneLabel": "安定・低圧力",
-            "distanceToDanger": 55.9,
-            "distanceToAttention": 20.9,
-            "positionPercent": 14.1,
-            "positionText": "注意線まで 20.9pt"
+            "distanceToDanger": 52,
+            "distanceToAttention": 17,
+            "positionPercent": 18,
+            "positionText": "注意線まで 17.0pt"
           },
           {
             "key": "labor",
@@ -10014,7 +10060,7 @@
         "modelVersion": "KOYA-HEGEMONY-PARADOX-1.0",
         "dataState": "estimated",
         "label": "覇権国パラドクス早期警戒",
-        "score": 55.7,
+        "score": 56.5,
         "state": "yellow",
         "nixonSimilarity": 52.7,
         "nixonState": "yellow",
@@ -10135,7 +10181,7 @@
           {
             "key": "nbfi",
             "label": "現代固有・非銀行信用",
-            "score": 65.1,
+            "score": 65.7,
             "resemblance": "危機前にレバレッジと相互連結が見えにくい点は2008年以前と共通。",
             "current": "FSB推計1.5〜2.0兆ドル。FRBは高いヘッジファンドレバレッジと一部ファンドの解約要求を報告。",
             "counterEvidence": "長期ロックアップ資金は預金取付けと異なり、即時の強制売却を弱める場合がある。",
@@ -10170,7 +10216,7 @@
           {
             "key": "strong_dollar",
             "label": "強いドルの二面性",
-            "score": 54.5,
+            "score": 55.1,
             "support": "安全資産需要と高金利がドル・米国資産への資金集中を支える。",
             "reversal": "輸出競争力、海外ドル債務、米国外の流動性を圧迫し、危機時のドル買いを自己増幅する。",
             "watch": "ドル指数、TIC民間/公的、クロスカレンシー、BISドル信用",
@@ -10215,7 +10261,7 @@
           {
             "key": "tariff_reshoring",
             "label": "関税・国内回帰",
-            "score": 37.9,
+            "score": 38.1,
             "support": "関税収入、国内生産、供給網再配置、安全保障上の冗長性を狙う。",
             "reversal": "輸入価格、部材コスト、報復、投資縮小で成長と家計を圧迫し得る。",
             "watch": "実効関税率、輸入物価、設備投資、国別FDI、実質消費",
@@ -10273,7 +10319,7 @@
           {
             "key": "nbfi_migration",
             "label": "銀行外への信用移転",
-            "score": 65.1,
+            "score": 65.7,
             "support": "長期資金と分散投資により、銀行預金の即時取付けリスクを分散できる。",
             "reversal": "評価遅延、解約制限、NAV融資、銀行コミットメントが同時に動くと損失が遅れて顕在化する。",
             "watch": "PIK、NAV、解約要求、BDC価格、銀行コミットメント",
@@ -10671,7 +10717,7 @@
             "ファンド別NAV・PIK・延滞・コベナンツ",
             "銀行、保険、年金、ファンド間の重複エクスポージャー"
           ],
-          "score": 41.9,
+          "score": 43.7,
           "state": "yellow",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -10679,7 +10725,7 @@
             {
               "key": "nbfi",
               "label": "非銀行・プライベート信用",
-              "score": 65.1
+              "score": 65.7
             },
             {
               "key": "liquidity",
@@ -10694,19 +10740,9 @@
           ],
           "contradictions": [
             {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
-            },
-            {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
-            },
-            {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
             }
           ]
         },
@@ -10754,7 +10790,7 @@
             "国別の外貨債務返済比率",
             "企業・政府の変動金利ドル債務満期表"
           ],
-          "score": 39.2,
+          "score": 40.5,
           "state": "yellow",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -10767,7 +10803,7 @@
             {
               "key": "dollar",
               "label": "ドル資金圧力",
-              "score": 51.4
+              "score": 52.6
             },
             {
               "key": "external",
@@ -10779,12 +10815,7 @@
             {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
-            },
-            {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
+              "score": 28.1
             }
           ]
         },
@@ -10828,7 +10859,7 @@
             "期待インフレの長期歴史整合系列",
             "賃金・価格転嫁の国際比較"
           ],
-          "score": 37.2,
+          "score": 38,
           "state": "yellow",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -10846,14 +10877,14 @@
             {
               "key": "regime",
               "label": "通貨制度・信認",
-              "score": 56.7
+              "score": 57.1
             }
           ],
           "contradictions": [
             {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
             },
             {
               "key": "demand",
@@ -10902,7 +10933,7 @@
             "米公式金準備に対する外国保有ドル比率",
             "各国の金交換請求・準備通貨構成の高頻度系列"
           ],
-          "score": 36.6,
+          "score": 37.3,
           "state": "yellow",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -10910,7 +10941,7 @@
             {
               "key": "regime",
               "label": "通貨制度・信認",
-              "score": 56.7
+              "score": 57.1
             },
             {
               "key": "inflation",
@@ -10920,19 +10951,19 @@
             {
               "key": "dollar",
               "label": "ドル資金圧力",
-              "score": 51.4
+              "score": 52.6
             }
           ],
           "contradictions": [
             {
               "key": "trade",
               "label": "貿易・外需低下",
-              "score": 33.4
+              "score": 34
             },
             {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
             }
           ]
         },
@@ -10980,8 +11011,8 @@
             "国別銀行の自国債保有集中",
             "国債CDS・クロスボーダー決済分断の統合"
           ],
-          "score": 33.9,
-          "state": "green",
+          "score": 36.4,
+          "state": "yellow",
           "dataCoverage": 76,
           "dataState": "estimated",
           "matches": [
@@ -11003,19 +11034,9 @@
           ],
           "contradictions": [
             {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
-            },
-            {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
-            },
-            {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
             }
           ]
         },
@@ -11059,7 +11080,7 @@
             "家計・機関別の実質国債保有損益",
             "資本規制と強制的国債需要の現代比較指標"
           ],
-          "score": 31.8,
+          "score": 32.7,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -11077,14 +11098,14 @@
           ],
           "contradictions": [
             {
-              "key": "trade",
-              "label": "貿易・外需低下",
-              "score": 33.4
-            },
-            {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
+            },
+            {
+              "key": "trade",
+              "label": "貿易・外需低下",
+              "score": 34
             }
           ]
         },
@@ -11132,7 +11153,7 @@
             "商業用不動産価格所得比",
             "担保価値と銀行・ノンバンク融資のルックスルー"
           ],
-          "score": 28.1,
+          "score": 30.5,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -11145,19 +11166,14 @@
           ],
           "contradictions": [
             {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
-            },
-            {
               "key": "production",
               "label": "生産・投資低下",
               "score": 30.1
             },
             {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
+              "key": "policy",
+              "label": "政策引締め",
+              "score": 28.1
             }
           ]
         },
@@ -11205,7 +11221,7 @@
             "銀行保有証券の含み損と預金流出の最新統合",
             "企業別の借換え壁と固定金利満期分布"
           ],
-          "score": 27.5,
+          "score": 29,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -11223,24 +11239,24 @@
             {
               "key": "dollar",
               "label": "ドル資金圧力",
-              "score": 51.4
+              "score": 52.6
             }
           ],
           "contradictions": [
             {
               "key": "policy",
               "label": "政策引締め",
-              "score": 23.1
+              "score": 28.1
+            },
+            {
+              "key": "curve",
+              "label": "逆イールド・金利曲線",
+              "score": 18
             },
             {
               "key": "demand",
               "label": "家計需要低下",
               "score": 21.9
-            },
-            {
-              "key": "curve",
-              "label": "逆イールド・金利曲線",
-              "score": 14.1
             }
           ]
         },
@@ -11289,7 +11305,7 @@
             "企業の未ヘッジ外貨債務",
             "固定・管理相場の防衛余力"
           ],
-          "score": 26.2,
+          "score": 28.4,
           "state": "green",
           "dataCoverage": 64,
           "dataState": "estimated",
@@ -11297,7 +11313,7 @@
             {
               "key": "dollar",
               "label": "ドル資金圧力",
-              "score": 51.4
+              "score": 52.6
             },
             {
               "key": "liquidity",
@@ -11306,98 +11322,15 @@
             }
           ],
           "contradictions": [
-            {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
-            },
             {
               "key": "trade",
               "label": "貿易・外需低下",
-              "score": 33.4
+              "score": 34
             },
             {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
-            }
-          ]
-        },
-        {
-          "id": "pandemic_2020",
-          "label": "パンデミック危機",
-          "period": "2020〜2021",
-          "sourceId": "FED_MONETARY_POLICY_COVID",
-          "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2020-03-mpr-summary.htm",
-          "trigger": "外生的な健康危機と移動制限による需要・供給の同時停止",
-          "signature": [
-            {
-              "key": "labor",
-              "weight": 0.25
-            },
-            {
-              "key": "production",
-              "weight": 0.2
-            },
-            {
-              "key": "market",
-              "weight": 0.15
-            },
-            {
-              "key": "demand",
-              "weight": 0.15
-            },
-            {
-              "key": "liquidity",
-              "weight": 0.15
-            },
-            {
-              "key": "energy",
-              "weight": 0.1
-            }
-          ],
-          "flow": [
-            "感染拡大という金融外のショック",
-            "移動・営業制限でサービス需要と供給が同時停止",
-            "失業保険申請・生産・市場ストレスが急変",
-            "中央銀行流動性と大規模財政支援で連鎖を遮断",
-            "再開時の供給制約と需要回復がインフレへ接続"
-          ],
-          "missing": [
-            "感染、医療逼迫、移動制限のリアルタイム系列",
-            "事業停止・供給網寸断の国際高頻度データ"
-          ],
-          "score": 25.7,
-          "state": "green",
-          "dataCoverage": 76,
-          "dataState": "estimated",
-          "matches": [
-            {
-              "key": "liquidity",
-              "label": "流動性・償還圧力",
-              "score": 75
-            },
-            {
-              "key": "energy",
-              "label": "エネルギー・地政学",
-              "score": 76.5
-            }
-          ],
-          "contradictions": [
-            {
-              "key": "production",
-              "label": "生産・投資低下",
-              "score": 30.1
-            },
-            {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
-            },
-            {
-              "key": "demand",
-              "label": "家計需要低下",
-              "score": 21.9
+              "key": "policy",
+              "label": "政策引締め",
+              "score": 28.1
             }
           ]
         },
@@ -11445,7 +11378,7 @@
             "株式の評価倍率・IPO・利益なき企業比率",
             "AI関連設備投資と収益化の企業別ギャップ"
           ],
-          "score": 24.8,
+          "score": 28,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -11458,19 +11391,97 @@
           ],
           "contradictions": [
             {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
+              "key": "production",
+              "label": "生産・投資低下",
+              "score": 30.1
             },
+            {
+              "key": "demand",
+              "label": "家計需要低下",
+              "score": 21.9
+            },
+            {
+              "key": "policy",
+              "label": "政策引締め",
+              "score": 28.1
+            }
+          ]
+        },
+        {
+          "id": "pandemic_2020",
+          "label": "パンデミック危機",
+          "period": "2020〜2021",
+          "sourceId": "FED_MONETARY_POLICY_COVID",
+          "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/2020-03-mpr-summary.htm",
+          "trigger": "外生的な健康危機と移動制限による需要・供給の同時停止",
+          "signature": [
+            {
+              "key": "labor",
+              "weight": 0.25
+            },
+            {
+              "key": "production",
+              "weight": 0.2
+            },
+            {
+              "key": "market",
+              "weight": 0.15
+            },
+            {
+              "key": "demand",
+              "weight": 0.15
+            },
+            {
+              "key": "liquidity",
+              "weight": 0.15
+            },
+            {
+              "key": "energy",
+              "weight": 0.1
+            }
+          ],
+          "flow": [
+            "感染拡大という金融外のショック",
+            "移動・営業制限でサービス需要と供給が同時停止",
+            "失業保険申請・生産・市場ストレスが急変",
+            "中央銀行流動性と大規模財政支援で連鎖を遮断",
+            "再開時の供給制約と需要回復がインフレへ接続"
+          ],
+          "missing": [
+            "感染、医療逼迫、移動制限のリアルタイム系列",
+            "事業停止・供給網寸断の国際高頻度データ"
+          ],
+          "score": 26.8,
+          "state": "green",
+          "dataCoverage": 76,
+          "dataState": "estimated",
+          "matches": [
+            {
+              "key": "liquidity",
+              "label": "流動性・償還圧力",
+              "score": 75
+            },
+            {
+              "key": "energy",
+              "label": "エネルギー・地政学",
+              "score": 76.5
+            }
+          ],
+          "contradictions": [
             {
               "key": "production",
               "label": "生産・投資低下",
               "score": 30.1
             },
             {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
+              "key": "demand",
+              "label": "家計需要低下",
+              "score": 21.9
+            },
+            {
+              "key": "labor",
+              "label": "雇用悪化",
+              "score": 4.8
             }
           ]
         },
@@ -11519,7 +11530,7 @@
             "銀行・ノンバンクのレバレッジと担保追証",
             "プライベート資産の実勢評価損"
           ],
-          "score": 24.7,
+          "score": 26.3,
           "state": "green",
           "dataCoverage": 64,
           "dataState": "estimated",
@@ -11537,19 +11548,14 @@
           ],
           "contradictions": [
             {
-              "key": "credit",
-              "label": "銀行・信用ストレス",
-              "score": 31.9
-            },
-            {
-              "key": "market",
-              "label": "市場ボラティリティ",
-              "score": 29.2
-            },
-            {
               "key": "curve",
               "label": "逆イールド・金利曲線",
-              "score": 14.1
+              "score": 18
+            },
+            {
+              "key": "labor",
+              "label": "雇用悪化",
+              "score": 4.8
             }
           ]
         }
@@ -11601,14 +11607,14 @@
           "url": "https://www.imf.org/external/pubs/ft/fandd/1999/06/aghevli.htm"
         },
         {
-          "sourceId": "FED_MONETARY_POLICY_COVID",
-          "label": "パンデミック危機",
-          "url": "https://www.federalreserve.gov/monetarypolicy/2020-03-mpr-summary.htm"
-        },
-        {
           "sourceId": "FRB_HISTORY_RECESSION_2001",
           "label": "ITバブル崩壊",
           "url": "https://www.federalreservehistory.org/essays/recession-of-2001"
+        },
+        {
+          "sourceId": "FED_MONETARY_POLICY_COVID",
+          "label": "パンデミック危機",
+          "url": "https://www.federalreserve.gov/monetarypolicy/2020-03-mpr-summary.htm"
         },
         {
           "sourceId": "FRB_HISTORY_GREAT_RECESSION",
@@ -11632,7 +11638,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SAHMREALTIME",
         "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-        "fetchedAt": "2026-12-10T23:22:31.857Z",
+        "fetchedAt": "2026-12-13T00:31:40.888Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -57.14285714285715,
@@ -11647,20 +11653,20 @@
         "unit": "%ポイント",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 0.57,
-        "observationDate": "2026-12-10",
-        "previousValue": 0.54,
-        "change": 0.029999999999999916,
+        "value": 0.51,
+        "observationDate": "2026-12-11",
+        "previousValue": 0.57,
+        "change": -0.05999999999999994,
         "dataState": "observed",
         "sourceId": "FRED_T10Y3M",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y3M",
-        "fetchedAt": "2026-12-10T23:22:31.870Z",
+        "fetchedAt": "2026-12-13T00:31:40.821Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": -40,
-        "change12m": 29.54545454545454,
+        "change3m": -42.69662921348315,
+        "change12m": 6.25,
         "change3mPoints": -0.38,
-        "change12mPoints": 0.12999999999999995
+        "change12mPoints": 0.030000000000000027
       },
       {
         "key": "initialClaims",
@@ -11676,7 +11682,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ICSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/ICSA",
-        "fetchedAt": "2026-12-10T23:22:31.775Z",
+        "fetchedAt": "2026-12-13T00:31:41.045Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.763285024154586,
@@ -11698,7 +11704,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CCSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/CCSA",
-        "fetchedAt": "2026-12-10T23:22:31.883Z",
+        "fetchedAt": "2026-12-13T00:31:41.005Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.42253521126761,
@@ -11720,7 +11726,7 @@
         "dataState": "observed",
         "sourceId": "FRED_UNRATE",
         "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE",
-        "fetchedAt": "2026-12-10T23:22:31.781Z",
+        "fetchedAt": "2026-12-13T00:31:40.719Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -2.4390243902438935,
@@ -11739,10 +11745,10 @@
         "observationDate": "2026-10-01",
         "previousValue": 7525,
         "change": 214,
-        "dataState": "observed",
+        "dataState": "stale_observed",
         "sourceId": "FRED_JTSJOL",
         "sourceUrl": "https://fred.stlouisfed.org/series/JTSJOL",
-        "fetchedAt": "2026-12-10T23:22:31.880Z",
+        "fetchedAt": "2026-12-13T00:31:41.519Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.507839127471037,
@@ -11764,7 +11770,7 @@
         "dataState": "observed",
         "sourceId": "FRED_TEMPHELPS",
         "sourceUrl": "https://fred.stlouisfed.org/series/TEMPHELPS",
-        "fetchedAt": "2026-12-10T23:22:32.029Z",
+        "fetchedAt": "2026-12-13T00:31:40.817Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.11539992041385005,
@@ -11778,7 +11784,13 @@
         "label": "米実質個人消費支出",
         "unit": "10億連鎖ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-25",
+          "nextReleaseDate": "2026-12-23",
+          "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
+          "verifiedAt": "2026-12-13T00:31:41.452Z"
+        },
         "value": 17003,
         "observationDate": "2026-10-01",
         "previousValue": 17008.8,
@@ -11786,7 +11798,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PCEC96",
         "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
-        "fetchedAt": "2026-12-10T23:22:31.827Z",
+        "fetchedAt": "2026-12-13T00:31:41.452Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.7071951479542316,
@@ -11800,7 +11812,13 @@
         "label": "米小売・飲食サービス売上",
         "unit": "100万ドル",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-17",
+          "nextReleaseDate": "2026-12-16",
+          "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
+          "verifiedAt": "2026-12-13T00:31:41.473Z"
+        },
         "value": 748220,
         "observationDate": "2026-10-01",
         "previousValue": 746637,
@@ -11808,7 +11826,7 @@
         "dataState": "observed",
         "sourceId": "FRED_RSAFS",
         "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
-        "fetchedAt": "2026-12-10T23:22:31.868Z",
+        "fetchedAt": "2026-12-13T00:31:41.473Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.507826253741885,
@@ -11822,7 +11840,13 @@
         "label": "米鉱工業生産指数",
         "unit": "指数",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-24",
+          "nextReleaseDate": "2026-12-16",
+          "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
+          "verifiedAt": "2026-12-13T00:31:41.450Z"
+        },
         "value": 102.2421,
         "observationDate": "2026-10-01",
         "previousValue": 102.6785,
@@ -11830,7 +11854,7 @@
         "dataState": "observed",
         "sourceId": "FRED_INDPRO",
         "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
-        "fetchedAt": "2026-12-10T23:22:31.857Z",
+        "fetchedAt": "2026-12-13T00:31:41.450Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.03316759320679541,
@@ -11844,7 +11868,13 @@
         "label": "米住宅着工件数",
         "unit": "千戸・年率",
         "cadence": "月次",
-        "releaseSchedule": null,
+        "releaseSchedule": {
+          "observationDate": "2026-10-01",
+          "releaseDate": "2026-11-18",
+          "nextReleaseDate": "2026-12-17",
+          "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
+          "verifiedAt": "2026-12-13T00:31:41.460Z"
+        },
         "value": 1309,
         "observationDate": "2026-10-01",
         "previousValue": 1191,
@@ -11852,7 +11882,7 @@
         "dataState": "observed",
         "sourceId": "FRED_HOUST",
         "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
-        "fetchedAt": "2026-12-10T23:22:31.791Z",
+        "fetchedAt": "2026-12-13T00:31:41.460Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -4.382761139517899,
@@ -11874,7 +11904,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MORTGAGE30US",
         "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-        "fetchedAt": "2026-12-10T23:22:31.847Z",
+        "fetchedAt": "2026-12-13T00:31:40.752Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 6.952662721893499,
@@ -11896,7 +11926,7 @@
         "dataState": "observed",
         "sourceId": "FRED_NFCI",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
-        "fetchedAt": "2026-12-10T23:22:31.830Z",
+        "fetchedAt": "2026-12-13T00:31:40.817Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -21.561338289962826,
@@ -11911,20 +11941,20 @@
         "unit": "%",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 3.65,
-        "observationDate": "2026-12-09",
-        "previousValue": 3.6,
-        "change": 0.04999999999999982,
+        "value": 3.76,
+        "observationDate": "2026-12-10",
+        "previousValue": 3.65,
+        "change": 0.10999999999999988,
         "dataState": "observed",
         "sourceId": "FRED_BAMLH0A0HYM2",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "fetchedAt": "2026-12-10T23:22:31.852Z",
+        "fetchedAt": "2026-12-13T00:31:40.720Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 34.68634686346863,
-        "change12m": 26.29757785467126,
-        "change3mPoints": 0.94,
-        "change12mPoints": 0.7599999999999998
+        "change3m": 39.25925925925924,
+        "change12m": 29.209621993127133,
+        "change3mPoints": 1.0599999999999996,
+        "change12mPoints": 0.8499999999999996
       },
       {
         "key": "vix",
@@ -11933,20 +11963,20 @@
         "unit": "指数",
         "cadence": "日次",
         "releaseSchedule": null,
-        "value": 20.73,
-        "observationDate": "2026-12-09",
-        "previousValue": 21.83,
-        "change": -1.0999999999999979,
+        "value": 26.23,
+        "observationDate": "2026-12-10",
+        "previousValue": 20.73,
+        "change": 5.5,
         "dataState": "observed",
         "sourceId": "FRED_VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-        "fetchedAt": "2026-12-10T23:22:31.864Z",
+        "fetchedAt": "2026-12-13T00:31:40.730Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
-        "change3m": 25.941676792223568,
-        "change12m": 22.445363260484342,
-        "change3mPoints": 4.27,
-        "change12mPoints": 3.8000000000000007
+        "change3m": 47.02914798206279,
+        "change12m": 66.3284717818643,
+        "change3mPoints": 8.39,
+        "change12mPoints": 10.46
       }
     ],
     "actions": [
@@ -11977,11 +12007,11 @@
     "label": "koya 総合判断・経営監視圧力指数",
     "modelVersion": "KOYA-OVERALL-PRESSURE-1.0",
     "dataState": "estimated",
-    "score": 45.7,
+    "score": 46.5,
     "state": "yellow",
     "zoneLabel": "注意・重点監視",
     "dataCoverage": 100,
-    "distanceToDanger": 24.3,
+    "distanceToDanger": 23.5,
     "thresholds": {
       "attention": 35,
       "midpoint": 50,
@@ -11992,7 +12022,7 @@
       {
         "key": "us_macro",
         "label": "米国景気低下圧力",
-        "score": 22.7,
+        "score": 24,
         "weight": 0.18,
         "sourceIds": [
           "FRED_SAHMREALTIME",
@@ -12008,7 +12038,7 @@
       {
         "key": "fiscal_hegemony",
         "label": "財政・覇権構造",
-        "score": 55.7,
+        "score": 56.5,
         "weight": 0.13,
         "sourceIds": [
           "CBO_BUDGET_2026_2036",
@@ -12023,7 +12053,7 @@
       {
         "key": "private_credit",
         "label": "プライベートクレジット",
-        "score": 52.7,
+        "score": 54.2,
         "weight": 0.14,
         "sourceIds": [
           "FSB_PRIVATE_CREDIT_2026",
@@ -12038,7 +12068,7 @@
       {
         "key": "capital_flow",
         "label": "ドル・世界資金フロー",
-        "score": 62.7,
+        "score": 63.2,
         "weight": 0.13,
         "sourceIds": [
           "UST_TIC_JUN_2026",
@@ -12053,7 +12083,7 @@
       {
         "key": "okinawa_life",
         "label": "沖縄生活・事業波及",
-        "score": 60.3,
+        "score": 61.8,
         "weight": 0.13,
         "sourceIds": [
           "FRED_DEXJPUS",
@@ -12113,19 +12143,19 @@
       {
         "key": "capital_flow",
         "label": "ドル・世界資金フロー",
-        "score": 62.7,
+        "score": 63.2,
         "state": "yellow"
       },
       {
         "key": "okinawa_life",
         "label": "沖縄生活・事業波及",
-        "score": 60.3,
+        "score": 61.8,
         "state": "yellow"
       },
       {
         "key": "fiscal_hegemony",
         "label": "財政・覇権構造",
-        "score": 55.7,
+        "score": 56.5,
         "state": "yellow"
       }
     ],
@@ -12148,8 +12178,8 @@
       },
       {
         "label": "米景気6本柱は低圧力",
-        "value": "22.7 / 100",
-        "observationDate": "2026-12-10",
+        "value": "24 / 100",
+        "observationDate": "2026-12-13",
         "sourceId": "KOYA-US-GLOBAL-FUNDAMENTALS-1.0",
         "sourceUrl": "https://fred.stlouisfed.org/",
         "dataState": "estimated"
@@ -12186,7 +12216,7 @@
       {
         "key": "dollar_purchasing_power",
         "label": "ドル建て購買力の追い風",
-        "score": 69.3,
+        "score": 69,
         "state": "green",
         "dataState": "estimated",
         "orientation": "opportunity",
@@ -12223,7 +12253,7 @@
       {
         "key": "treasury_dollar_regime",
         "label": "米国債・ドル制度転換圧力",
-        "score": 56.9,
+        "score": 58.3,
         "state": "yellow",
         "dataState": "estimated",
         "orientation": "risk",
@@ -12241,7 +12271,7 @@
       {
         "key": "okinawa_operating_cost",
         "label": "沖縄の原価・物流圧力",
-        "score": 60.3,
+        "score": 61.8,
         "state": "yellow",
         "dataState": "estimated",
         "orientation": "risk",
@@ -12263,7 +12293,7 @@
       {
         "key": "strategic_expansion_window",
         "label": "Family Tree Oki展開余地",
-        "score": 66.7,
+        "score": 66.3,
         "state": "green",
         "dataState": "estimated",
         "orientation": "opportunity",
@@ -12309,9 +12339,9 @@
           "key": "echo2d",
           "label": "2Dエコー",
           "yen": 15000,
-          "usd": 92.82,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 92.95,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12319,9 +12349,9 @@
           "key": "echo4d",
           "label": "4Dエコー",
           "yen": 20000,
-          "usd": 123.76,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 123.94,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12329,9 +12359,9 @@
           "key": "heartbeat_plush",
           "label": "心音ぬいぐるみ",
           "yen": 6000,
-          "usd": 37.13,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 37.18,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12339,9 +12369,9 @@
           "key": "postpartum_low",
           "label": "産後ケア・下限",
           "yen": 60000,
-          "usd": 371.29,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 371.82,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12349,9 +12379,9 @@
           "key": "postpartum_high",
           "label": "産後ケア・上限",
           "yen": 75000,
-          "usd": 464.11,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 464.77,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12359,9 +12389,9 @@
           "key": "babysitter",
           "label": "ベビーシッター・通常1時間",
           "yen": 3500,
-          "usd": 21.66,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 21.69,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         },
@@ -12369,9 +12399,9 @@
           "key": "babysitter_night",
           "label": "ベビーシッター・夜間1時間",
           "yen": 5000,
-          "usd": 30.94,
-          "fx": 161.6,
-          "observationDate": "2026-12-10",
+          "usd": 30.98,
+          "fx": 161.37,
+          "observationDate": "2026-12-11",
           "dataState": "estimated",
           "sourceId": "YAHOO_FINANCE_JPY=X"
         }
@@ -12674,15 +12704,15 @@
           }
         },
         "scoreMeaning": "発見の検証優先度。制度成功率・債務危機確率ではない",
-        "observationDate": "2026-12-09",
+        "observationDate": "2026-12-10",
         "evidence": [
           {
             "seriesId": "FRED_DGS10",
             "label": "米国債10年利回り",
-            "value": 4.92,
+            "value": 4.93,
             "unit": "%",
-            "observationDate": "2026-12-09",
-            "retrievedAt": "2026-12-10T23:22:32.305Z",
+            "observationDate": "2026-12-10",
+            "retrievedAt": "2026-12-13T00:31:41.309Z",
             "dataState": "observed",
             "sourceId": "FRED_DGS10",
             "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
@@ -12748,7 +12778,7 @@
           "sourceUrl": "https://treasurydirect.gov/auctions/announcements-data-results/"
         },
         "optionalBusinessTranslation": "ドル円への方向予測には使わず、ドル購買力・米国家計信用・円建て原価の三経路を別々に確認する。",
-        "relatedHegemonyScore": 55.7,
+        "relatedHegemonyScore": 56.5,
         "priorityScore": 64,
         "scoreWeights": {
           "evidenceQualityCoverage": 0.35,
@@ -12820,7 +12850,7 @@
             "value": 193000,
             "unit": "件",
             "observationDate": "2026-12-05",
-            "retrievedAt": "2026-12-10T23:22:31.775Z",
+            "retrievedAt": "2026-12-13T00:31:41.045Z",
             "dataState": "observed",
             "sourceId": "FRED_ICSA",
             "sourceUrl": "https://fred.stlouisfed.org/series/ICSA"
@@ -12831,7 +12861,7 @@
             "value": 1661000,
             "unit": "件",
             "observationDate": "2026-11-28",
-            "retrievedAt": "2026-12-10T23:22:31.883Z",
+            "retrievedAt": "2026-12-13T00:31:41.005Z",
             "dataState": "observed",
             "sourceId": "FRED_CCSA",
             "sourceUrl": "https://fred.stlouisfed.org/series/CCSA"
@@ -12842,7 +12872,7 @@
             "value": -6,
             "unit": "千人",
             "observationDate": "2026-11-01",
-            "retrievedAt": "2026-12-10T23:22:32.284Z",
+            "retrievedAt": "2026-12-13T00:31:41.418Z",
             "dataState": "observed",
             "sourceId": "FRED_PAYEMS",
             "sourceUrl": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -13557,13 +13587,13 @@
   "health": {
     "status": "passed_with_warnings",
     "label": "主要機能は正常・要確認項目あり",
-    "checkedAt": "2026-12-10T23:22:35.288Z",
+    "checkedAt": "2026-12-13T00:31:47.597Z",
     "totals": {
       "failed": 0,
       "unknown": 4,
-      "stale": 3,
+      "stale": 5,
       "total": 397,
-      "observed": 113,
+      "observed": 111,
       "observedPartial": 243,
       "estimated": 34
     },
@@ -13573,8 +13603,8 @@
         "stateCounts": {
           "observed_partial": 243,
           "estimated": 34,
-          "observed": 113,
-          "stale_observed": 3,
+          "observed": 111,
+          "stale_observed": 5,
           "unknown": 4
         }
       },
@@ -13583,32 +13613,32 @@
       },
       "independentIndicatorCore": {
         "total": 161,
-        "currentObservedSharePct": 86.3,
+        "currentObservedSharePct": 85.1,
         "observedEvidenceSharePct": 88.2,
-        "staleObservedSharePct": 1.9
+        "staleObservedSharePct": 3.1
       },
       "allJsonStateNodes": {
         "total": 628,
         "stateCounts": {
           "observed_partial": 255,
           "unknown": 11,
-          "observed": 174,
+          "observed": 172,
           "estimated": 181,
-          "blocked_or_failed": 2,
-          "stale_observed": 5
+          "stale_observed": 7,
+          "blocked_or_failed": 2
         },
         "note": "監視本体以外の証拠・派生・取得経路も含む。重複派生を含むため監視本体とは直接比較しない。"
       }
     },
     "quality": {
-      "currentObservedSharePct": 89.7,
+      "currentObservedSharePct": 89.2,
       "observedEvidenceSharePct": 90.4,
-      "staleObservedSharePct": 0.8,
-      "decisionCurrentObservedSharePct": 86.3,
-      "decisionStaleObservedSharePct": 1.9,
+      "staleObservedSharePct": 1.3,
+      "decisionCurrentObservedSharePct": 85.1,
+      "decisionStaleObservedSharePct": 3.1,
       "decisionScope": "independent_external_indicator_core_excluding_world_map_and_derived_panels",
       "estimatedSharePct": 8.6,
-      "mapExcludedCurrentObservedSharePct": 86.3,
+      "mapExcludedCurrentObservedSharePct": 85.1,
       "definitions": {
         "currentObservedSharePct": "observedとobserved_partialの合計÷監視本体総数",
         "observedEvidenceSharePct": "observed・observed_partial・stale_observedの合計÷監視本体総数",
@@ -13646,7 +13676,8 @@
         "label": "米国マクロ・為替・国債",
         "total": 38,
         "counts": {
-          "observed": 36,
+          "observed": 35,
+          "stale_observed": 1,
           "observed_partial": 2
         },
         "failedIds": []
@@ -13716,7 +13747,8 @@
         "label": "米国景気・世界波及予測",
         "total": 17,
         "counts": {
-          "observed": 16,
+          "observed": 15,
+          "stale_observed": 1,
           "estimated": 1
         },
         "failedIds": []
@@ -13782,7 +13814,7 @@
       {
         "id": "freshnessGate",
         "result": "passed",
-        "note": "独立外部指標（地図・派生判断パネルを除外）の現行実測 86.3%（基準85%以上）・旧実測 1.9%（基準10%以下）。地図・派生パネルは別表示"
+        "note": "独立外部指標（地図・派生判断パネルを除外）の現行実測 85.1%（基準85%以上）・旧実測 3.1%（基準10%以下）。地図・派生パネルは別表示"
       },
       {
         "id": "japanUsTreasury",
@@ -13797,7 +13829,7 @@
       {
         "id": "multiSourceVerification",
         "result": true,
-        "note": "6経路・ECBドル円 161.197605"
+        "note": "6経路・ECBドル円 161.201479"
       },
       {
         "id": "worldCoverage",
@@ -13812,7 +13844,7 @@
       {
         "id": "overallJudgment",
         "result": "passed",
-        "note": "8領域・総合 45.7"
+        "note": "8領域・総合 46.5"
       },
       {
         "id": "businessCompass",
@@ -13832,7 +13864,7 @@
       {
         "id": "modelValidation",
         "result": "warning",
-        "note": "暫定リプレイ136標本、前向き29件・成熟15件。90日確定検証は継続中"
+        "note": "暫定リプレイ136標本、前向き30件・成熟18件。90日確定検証は継続中"
       },
       {
         "id": "sourceTrace",
@@ -13855,7 +13887,7 @@
     "id": "KOYA_DECISION_RELIABILITY_1_0",
     "dataState": "estimated",
     "score": 79,
-    "rawScore": 90.7,
+    "rawScore": 90.4,
     "cap": 79,
     "grade": "B",
     "label": "条件付きで判断補助に利用可能",
@@ -13889,10 +13921,10 @@
       {
         "key": "freshness",
         "label": "鮮度",
-        "score": 86.3,
+        "score": 85.1,
         "weight": 0.25,
         "dataState": "observed",
-        "note": "独立外部指標 86.3% / 旧実測 1.9%（地図・派生判断パネルを除外）"
+        "note": "独立外部指標 85.1% / 旧実測 3.1%（地図・派生判断パネルを除外）"
       },
       {
         "key": "traceability",
@@ -13916,7 +13948,7 @@
         "score": 100,
         "weight": 0.15,
         "dataState": "observed_partial",
-        "note": "6経路。ECBと市場値の差 0.249%"
+        "note": "6経路。ECBと市場値の差 0.104%"
       },
       {
         "key": "modelValidation",
@@ -13947,7 +13979,7 @@
     "limitations": [
       "危機発生確率ではない",
       "過去リプレイは改定後系列による暫定値",
-      "前向き90日検証は29件収集・15件成熟",
+      "前向き90日検証は30件収集・18件成熟",
       "Family Tree Okiの実績KPIは対象外。外部環境データのみで信頼度を評価"
     ],
     "nextActions": [
@@ -13961,7 +13993,7 @@
   "globalSourceNetwork": {
     "modelVersion": "KOYA-GLOBAL-SOURCE-NETWORK-1.0",
     "strategy": "official_api_adapter_registry",
-    "generatedAt": "2026-12-10T23:22:38.741Z",
+    "generatedAt": "2026-12-13T00:31:51.077Z",
     "dataState": "observed_partial",
     "principle": "一次・公式APIを数値取得の主経路、文書・ニュース・動画を発見リードとし、取得成功をURL登録と分離する。",
     "activeProbes": [
@@ -13971,11 +14003,11 @@
         "family": "currency_credit",
         "cadence": "daily",
         "dataState": "observed",
-        "checkedAt": "2026-12-10T23:22:35.363Z",
+        "checkedAt": "2026-12-13T00:31:47.680Z",
         "sourceUrl": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[number]=1&page[size]=1",
         "sample": {
-          "observationDate": "2026-12-09",
-          "value": 40789040836956.48,
+          "observationDate": "2026-12-10",
+          "value": 40806765587446.26,
           "unit": "USD"
         }
       },
@@ -13985,7 +14017,7 @@
         "family": "economy",
         "cadence": "annual",
         "dataState": "observed",
-        "checkedAt": "2026-12-10T23:22:35.396Z",
+        "checkedAt": "2026-12-13T00:31:47.716Z",
         "sourceUrl": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=10",
         "sample": {
           "observationDate": "2025",
@@ -13999,7 +14031,7 @@
         "family": "credit_liquidity",
         "cadence": "daily",
         "dataState": "observed_partial",
-        "checkedAt": "2026-12-10T23:22:35.397Z",
+        "checkedAt": "2026-12-13T00:31:47.717Z",
         "sourceUrl": "https://data.financialresearch.gov/v1/series/dataset?dataset=tyld",
         "sample": {
           "observationDate": null,
@@ -14110,3 +14142,4 @@
     "warning": "登録済みURLは取得成功を意味しない。dataState、観測日、取得日時、利用条件を系列ごとに確認する。"
   }
 }
+
