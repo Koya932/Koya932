@@ -1,6 +1,6 @@
 {
   "schemaVersion": 18,
-  "generatedAt": "2026-12-27T00:48:47.154Z",
+  "generatedAt": "2026-12-27T00:58:25.422Z",
   "dashboardTimeZone": "Asia/Tokyo",
   "freshnessPolicy": {
     "basis": "as_of_now_latest_available",
@@ -24,12 +24,12 @@
     ]
   },
   "releaseControl": {
-    "runId": "KOYA-20261227T004847154Z",
-    "generatedAt": "2026-12-27T00:48:47.154Z",
+    "runId": "KOYA-20261227T005825422Z",
+    "generatedAt": "2026-12-27T00:58:25.422Z",
     "publicHashMethod": "ブラウザで公開JSON本文のSHA-256を算出",
     "releaseManifestVersion": "KOYA-RUN-MANIFEST-1.0",
     "sheetSyncState": "observed",
-    "publicationState": "observed",
+    "publicationState": "observed_partial",
     "requiredSheetTabs": [
       "10_取得ログ",
       "19_日次監視",
@@ -42,11 +42,11 @@
       "26_世界データ取得網"
     ],
     "publishGate": "ローカル監査、Sheet同一run読戻し、許可ファイル確認の全合格後だけ公開",
-    "sheetSyncNote": "主要9タブと鮮度タブの1,831セル（数式9件）および修繕セルを同一run_idで読み戻した。",
-    "sheetSyncedAt": "2026-12-27T00:53:06.633Z",
-    "sheetReadbackRunId": "KOYA-20261227T004847154Z",
-    "publishedAt": "2026-12-27T00:54:04.825Z",
-    "publicReadbackRunId": "KOYA-20261227T004847154Z"
+    "sheetSyncNote": "主要10タブの1887セル・数式9件を同一run_idで読み戻した。",
+    "sheetSyncedAt": "2026-12-27T00:59:47.240Z",
+    "sheetReadbackRunId": "KOYA-20261227T005825422Z",
+    "publishedAt": "2026-12-27T00:59:47.241Z",
+    "publicReadbackRunId": null
   },
   "modelValidation": {
     "modelVersion": "KOYA-DUAL-TRACK-VALIDATION-1.0",
@@ -2238,7 +2238,7 @@
         "releaseDate": "2026-12-21",
         "nextReleaseDate": "2026-12-28",
         "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-        "verifiedAt": "2026-12-27T00:48:48.080Z"
+        "verifiedAt": "2026-12-27T00:58:26.380Z"
       },
       "value": 161.67,
       "observationDate": "2026-12-18",
@@ -2247,7 +2247,7 @@
       "dataState": "observed",
       "sourceId": "FRED_DEXJPUS",
       "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-      "fetchedAt": "2026-12-27T00:48:48.080Z",
+      "fetchedAt": "2026-12-27T00:58:26.380Z",
       "authenticationState": "authenticated",
       "retrievalTransport": "FRED_API_v2",
       "change3m": 3.059858481545219,
@@ -2264,7 +2264,7 @@
       "dataState": "observed",
       "sourceId": "ECB_EXR_D_USD_JPY_EUR_SP00_A",
       "sourceUrl": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY.EUR.SP00.A?lastNObservations=5&format=csvdata",
-      "fetchedAt": "2026-12-27T00:48:48.828Z",
+      "fetchedAt": "2026-12-27T00:58:26.841Z",
       "authenticationState": "unauthenticated_official_public_api",
       "retrievalTransport": "ECB_SDMX_2_1_CSV",
       "formula": "EUR/JPY ÷ EUR/USD = USD/JPY",
@@ -2327,7 +2327,7 @@
       "dataState": "observed_partial",
       "sourceId": "YAHOO_FINANCE_JPY=X",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
-      "fetchedAt": "2026-12-27T00:48:48.827Z",
+      "fetchedAt": "2026-12-27T00:58:26.840Z",
       "marketObservedAt": "2026-12-25T08:19:42.000Z",
       "marketStatus": "closed_or_delayed",
       "latestAvailable": true,
@@ -2468,7 +2468,7 @@
           "releaseDate": "2026-12-21",
           "nextReleaseDate": "2026-12-28",
           "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-          "verifiedAt": "2026-12-27T00:48:48.080Z"
+          "verifiedAt": "2026-12-27T00:58:26.380Z"
         },
         "value": 161.67,
         "observationDate": "2026-12-18",
@@ -2477,7 +2477,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DEXJPUS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DEXJPUS",
-        "fetchedAt": "2026-12-27T00:48:48.080Z",
+        "fetchedAt": "2026-12-27T00:58:26.380Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 3.059858481545219,
@@ -2499,7 +2499,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DFF",
         "sourceUrl": "https://fred.stlouisfed.org/series/DFF",
-        "fetchedAt": "2026-12-27T00:48:47.655Z",
+        "fetchedAt": "2026-12-27T00:58:25.954Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 6.70103092783505,
@@ -2521,7 +2521,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DGS2",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS2",
-        "fetchedAt": "2026-12-27T00:48:47.755Z",
+        "fetchedAt": "2026-12-27T00:58:25.947Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.972399150743099,
@@ -2540,7 +2540,7 @@
           "releaseDate": "2026-12-23",
           "nextReleaseDate": "2026-12-28",
           "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-          "verifiedAt": "2026-12-27T00:48:48.273Z"
+          "verifiedAt": "2026-12-27T00:58:26.369Z"
         },
         "value": 5.02,
         "observationDate": "2026-12-22",
@@ -2549,7 +2549,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DGS10",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-        "fetchedAt": "2026-12-27T00:48:48.274Z",
+        "fetchedAt": "2026-12-27T00:58:26.369Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.2096774193548265,
@@ -2571,7 +2571,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DGS30",
         "sourceUrl": "https://fred.stlouisfed.org/series/DGS30",
-        "fetchedAt": "2026-12-27T00:48:47.995Z",
+        "fetchedAt": "2026-12-27T00:58:25.947Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.2684310018903586,
@@ -2590,7 +2590,7 @@
           "releaseDate": "2026-12-21",
           "nextReleaseDate": "2026-12-28",
           "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-          "verifiedAt": "2026-12-27T00:48:48.300Z"
+          "verifiedAt": "2026-12-27T00:58:26.534Z"
         },
         "value": 125.8799,
         "observationDate": "2026-12-18",
@@ -2599,7 +2599,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DTWEXBGS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-        "fetchedAt": "2026-12-27T00:48:48.300Z",
+        "fetchedAt": "2026-12-27T00:58:26.534Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.327105853490788,
@@ -2621,7 +2621,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MMMFFAQ027S",
         "sourceUrl": "https://fred.stlouisfed.org/series/MMMFFAQ027S",
-        "fetchedAt": "2026-12-27T00:48:47.832Z",
+        "fetchedAt": "2026-12-27T00:58:25.899Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.6651523792216785,
@@ -2643,7 +2643,7 @@
         "dataState": "observed",
         "sourceId": "FRED_A229RX0",
         "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
-        "fetchedAt": "2026-12-27T00:48:47.671Z",
+        "fetchedAt": "2026-12-27T00:58:25.944Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.4564423578508059,
@@ -2665,7 +2665,7 @@
         "dataState": "observed",
         "sourceId": "FRED_UNRATE",
         "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE",
-        "fetchedAt": "2026-12-27T00:48:48.125Z",
+        "fetchedAt": "2026-12-27T00:58:26.084Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -2.4390243902438935,
@@ -2687,7 +2687,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CPIAUCSL",
         "sourceUrl": "https://fred.stlouisfed.org/series/CPIAUCSL",
-        "fetchedAt": "2026-12-27T00:48:47.976Z",
+        "fetchedAt": "2026-12-27T00:58:26.433Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.9173048893996727,
@@ -2710,7 +2710,7 @@
         "dataState": "observed",
         "sourceId": "FRED_GDPC1",
         "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-        "fetchedAt": "2026-12-27T00:48:48.283Z",
+        "fetchedAt": "2026-12-27T00:58:26.440Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.046168817278903,
@@ -2733,7 +2733,7 @@
         "dataState": "observed",
         "sourceId": "FRED_BAMLH0A0HYM2",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "fetchedAt": "2026-12-27T00:48:47.707Z",
+        "fetchedAt": "2026-12-27T00:58:26.058Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 30.03663003663004,
@@ -2755,7 +2755,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SOFR",
         "sourceUrl": "https://fred.stlouisfed.org/series/SOFR",
-        "fetchedAt": "2026-12-27T00:48:47.718Z",
+        "fetchedAt": "2026-12-27T00:58:26.017Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 8.268733850129205,
@@ -2777,7 +2777,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCILM",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCILM",
-        "fetchedAt": "2026-12-27T00:48:47.677Z",
+        "fetchedAt": "2026-12-27T00:58:26.035Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": null,
@@ -2799,7 +2799,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCIS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCIS",
-        "fetchedAt": "2026-12-27T00:48:47.724Z",
+        "fetchedAt": "2026-12-27T00:58:25.945Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 183.33333333333331,
@@ -2821,7 +2821,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRBLACBS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRBLACBS",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.065Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.78125,
@@ -2843,7 +2843,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DCOILWTICO",
         "sourceUrl": "https://fred.stlouisfed.org/series/DCOILWTICO",
-        "fetchedAt": "2026-12-27T00:48:47.738Z",
+        "fetchedAt": "2026-12-27T00:58:26.064Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -10.133803547349851,
@@ -2865,7 +2865,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DCOILBRENTEU",
         "sourceUrl": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
-        "fetchedAt": "2026-12-27T00:48:47.877Z",
+        "fetchedAt": "2026-12-27T00:58:25.948Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -19.00948733571243,
@@ -2887,7 +2887,7 @@
         "dataState": "observed",
         "sourceId": "FRED_VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-        "fetchedAt": "2026-12-27T00:48:47.707Z",
+        "fetchedAt": "2026-12-27T00:58:25.968Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 3.293807641633739,
@@ -2909,7 +2909,7 @@
         "dataState": "observed",
         "sourceId": "FRED_T10Y3M",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y3M",
-        "fetchedAt": "2026-12-27T00:48:47.726Z",
+        "fetchedAt": "2026-12-27T00:58:25.988Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -38.297872340425535,
@@ -2931,7 +2931,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SAHMREALTIME",
         "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-        "fetchedAt": "2026-12-27T00:48:47.820Z",
+        "fetchedAt": "2026-12-27T00:58:26.069Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -57.14285714285715,
@@ -2953,7 +2953,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ICSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/ICSA",
-        "fetchedAt": "2026-12-27T00:48:47.843Z",
+        "fetchedAt": "2026-12-27T00:58:26.048Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -8.585858585858585,
@@ -2975,7 +2975,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CCSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/CCSA",
-        "fetchedAt": "2026-12-27T00:48:47.753Z",
+        "fetchedAt": "2026-12-27T00:58:26.049Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -3.5046728971962593,
@@ -2997,7 +2997,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PAYEMS",
         "sourceUrl": "https://fred.stlouisfed.org/series/PAYEMS",
-        "fetchedAt": "2026-12-27T00:48:48.489Z",
+        "fetchedAt": "2026-12-27T00:58:26.494Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.0886413357809257,
@@ -3027,7 +3027,7 @@
         "dataState": "observed",
         "sourceId": "FRED_JTSJOL",
         "sourceUrl": "https://fred.stlouisfed.org/series/JTSJOL",
-        "fetchedAt": "2026-12-27T00:48:47.701Z",
+        "fetchedAt": "2026-12-27T00:58:25.937Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.507839127471037,
@@ -3049,7 +3049,7 @@
         "dataState": "observed",
         "sourceId": "FRED_TEMPHELPS",
         "sourceUrl": "https://fred.stlouisfed.org/series/TEMPHELPS",
-        "fetchedAt": "2026-12-27T00:48:47.651Z",
+        "fetchedAt": "2026-12-27T00:58:25.945Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.11539992041385005,
@@ -3071,7 +3071,7 @@
         "dataState": "observed",
         "sourceId": "FRED_INDPRO",
         "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
-        "fetchedAt": "2026-12-27T00:48:48.006Z",
+        "fetchedAt": "2026-12-27T00:58:25.952Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.053014593685185574,
@@ -3093,7 +3093,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PCEC96",
         "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
-        "fetchedAt": "2026-12-27T00:48:47.668Z",
+        "fetchedAt": "2026-12-27T00:58:26.078Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.34217531626188347,
@@ -3115,7 +3115,7 @@
         "dataState": "observed",
         "sourceId": "FRED_RSAFS",
         "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.025Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.1122184680122382,
@@ -3145,7 +3145,7 @@
         "dataState": "observed",
         "sourceId": "FRED_BUSINV",
         "sourceUrl": "https://fred.stlouisfed.org/series/BUSINV",
-        "fetchedAt": "2026-12-27T00:48:47.868Z",
+        "fetchedAt": "2026-12-27T00:58:25.967Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.7911223486444694,
@@ -3175,7 +3175,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ISRATIO",
         "sourceUrl": "https://fred.stlouisfed.org/series/ISRATIO",
-        "fetchedAt": "2026-12-27T00:48:47.718Z",
+        "fetchedAt": "2026-12-27T00:58:26.072Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -2.2058823529411797,
@@ -3197,7 +3197,7 @@
         "dataState": "observed",
         "sourceId": "FRED_HOUST",
         "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
-        "fetchedAt": "2026-12-27T00:48:47.968Z",
+        "fetchedAt": "2026-12-27T00:58:25.944Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.953125000000004,
@@ -3219,7 +3219,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MORTGAGE30US",
         "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.050Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.560455192034139,
@@ -3241,7 +3241,7 @@
         "dataState": "observed",
         "sourceId": "FRED_NFCI",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
-        "fetchedAt": "2026-12-27T00:48:48.112Z",
+        "fetchedAt": "2026-12-27T00:58:26.027Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -15.769230769230768,
@@ -3263,7 +3263,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PB0000031Q225SBEA",
         "sourceUrl": "https://fred.stlouisfed.org/series/PB0000031Q225SBEA",
-        "fetchedAt": "2026-12-27T00:48:47.827Z",
+        "fetchedAt": "2026-12-27T00:58:25.945Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 19.56521739130437,
@@ -3284,7 +3284,7 @@
         "change": 52.490234375,
         "cadence": "日次",
         "dataState": "observed_partial",
-        "fetchedAt": "2026-12-27T00:48:48.489Z",
+        "fetchedAt": "2026-12-27T00:58:26.535Z",
         "retrievalMethod": "market_snapshot",
         "note": "市場配信の生成時スナップショット。公式統計ではなく、終値訂正・配信遅延の可能性があります。",
         "change3m": -3.5461461733757083,
@@ -3305,7 +3305,7 @@
         "change": 28.099853515625,
         "cadence": "日次",
         "dataState": "observed_partial",
-        "fetchedAt": "2026-12-27T00:48:48.490Z",
+        "fetchedAt": "2026-12-27T00:58:26.535Z",
         "retrievalMethod": "market_snapshot",
         "note": "市場配信の生成時スナップショット。公式統計ではなく、終値訂正・配信遅延の可能性があります。",
         "change3m": -15.153560931319799,
@@ -3323,7 +3323,7 @@
       "dataState": "observed",
       "sourceId": "UST_DEBT_TO_PENNY",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/debt-to-the-penny",
-      "fetchedAt": "2026-12-27T00:48:49.275Z"
+      "fetchedAt": "2026-12-27T00:58:27.346Z"
     },
     "yieldCurve": [
       {
@@ -3346,7 +3346,7 @@
   "dataCollectionArchitecture": {
     "dataState": "observed_partial",
     "strategy": "multi_source_verification",
-    "generatedAt": "2026-12-27T00:48:47.154Z",
+    "generatedAt": "2026-12-27T00:58:25.422Z",
     "conclusion": "有料市場APIだけに依存せず、公式公開API・中央銀行基準値・市場スナップショット・一次情報を分離し、同じ指標を複数経路で照合する。",
     "lanes": [
       {
@@ -7198,7 +7198,7 @@
   },
   "geopoliticalEvents": {
     "dataState": "observed_partial",
-    "verifiedAt": "2026-12-27T00:48:55.762Z",
+    "verifiedAt": "2026-12-27T00:58:32.937Z",
     "automatedFeeds": {
       "reliefWeb": {
         "dataState": "blocked_or_failed",
@@ -7818,7 +7818,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SOFR",
         "sourceUrl": "https://fred.stlouisfed.org/series/SOFR",
-        "fetchedAt": "2026-12-27T00:48:47.718Z",
+        "fetchedAt": "2026-12-27T00:58:26.017Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 8.268733850129205,
@@ -7840,7 +7840,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCILM",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCILM",
-        "fetchedAt": "2026-12-27T00:48:47.677Z",
+        "fetchedAt": "2026-12-27T00:58:26.035Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": null,
@@ -7862,7 +7862,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRTSCIS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRTSCIS",
-        "fetchedAt": "2026-12-27T00:48:47.724Z",
+        "fetchedAt": "2026-12-27T00:58:25.945Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 183.33333333333331,
@@ -7884,7 +7884,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DRBLACBS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DRBLACBS",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.065Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.78125,
@@ -8331,7 +8331,7 @@
           "releaseDate": "2026-12-21",
           "nextReleaseDate": "2026-12-28",
           "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-          "verifiedAt": "2026-12-27T00:48:48.300Z"
+          "verifiedAt": "2026-12-27T00:58:26.534Z"
         },
         "value": 125.8799,
         "observationDate": "2026-12-18",
@@ -8340,7 +8340,7 @@
         "dataState": "observed",
         "sourceId": "FRED_DTWEXBGS",
         "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
-        "fetchedAt": "2026-12-27T00:48:48.300Z",
+        "fetchedAt": "2026-12-27T00:58:26.534Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.327105853490788,
@@ -8362,7 +8362,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MMMFFAQ027S",
         "sourceUrl": "https://fred.stlouisfed.org/series/MMMFFAQ027S",
-        "fetchedAt": "2026-12-27T00:48:47.832Z",
+        "fetchedAt": "2026-12-27T00:58:25.899Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.6651523792216785,
@@ -8384,7 +8384,7 @@
         "dataState": "observed",
         "sourceId": "FRED_A229RX0",
         "sourceUrl": "https://fred.stlouisfed.org/series/A229RX0",
-        "fetchedAt": "2026-12-27T00:48:47.671Z",
+        "fetchedAt": "2026-12-27T00:58:25.944Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.4564423578508059,
@@ -8857,7 +8857,7 @@
       "title": "The U.S. Is Now Buying Yen",
       "channel": "Andrei Jikh",
       "publishedAt": "2026-08-06",
-      "reviewedAt": "2026-12-27T00:48:47.154Z",
+      "reviewedAt": "2026-12-27T00:58:25.422Z",
       "url": "https://youtu.be/dlaVKt9-Tfg",
       "dataState": "observed_partial",
       "role": "二次解説・仮説形成",
@@ -8921,7 +8921,7 @@
       "dataState": "observed",
       "sourceId": "FRED_GDPC1",
       "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-      "fetchedAt": "2026-12-27T00:48:48.283Z",
+      "fetchedAt": "2026-12-27T00:58:26.440Z",
       "releaseSchedule": null,
       "note": "BEA公表の実質GDP水準から計算：4.3%（前期比年率）。次回公表（米国現地日付）：未確認"
     },
@@ -8935,7 +8935,7 @@
         "dataState": "observed",
         "sourceId": "FRED_GDPC1",
         "sourceUrl": "https://fred.stlouisfed.org/series/GDPC1",
-        "fetchedAt": "2026-12-27T00:48:48.283Z",
+        "fetchedAt": "2026-12-27T00:58:26.440Z",
         "releaseSchedule": null,
         "note": "BEA公表の実質GDP水準から計算：4.3%（前期比年率）。次回公表（米国現地日付）：未確認"
       },
@@ -8949,7 +8949,7 @@
         "dataState": "estimated",
         "sourceId": "ATLANTA_FED_GDPNOW",
         "sourceUrl": "https://www.atlantafed.org/research-and-data/data/gdpnow",
-        "fetchedAt": "2026-12-27T00:48:55.758Z",
+        "fetchedAt": "2026-12-27T00:58:32.931Z",
         "releaseSchedule": {
           "releaseDate": "2026-12-23",
           "nextReleaseDate": "2027-01-04"
@@ -9355,8 +9355,9 @@
         {
           "key": "fiscal",
           "label": "財政・国債利払い",
-          "score": 54.9,
+          "score": 55.9,
           "sourceIds": [
+            "CBO_FY2026_ACTUAL",
             "CBO_BUDGET_2026_2036"
           ],
           "read": "政府債務、財政赤字、純利払いの同時圧力。インフレで債務実質価値を下げても借換え費用が上がるパラドクスを監視。",
@@ -9598,23 +9599,6 @@
         ],
         "midpointParameters": [
           {
-            "key": "fiscal",
-            "label": "財政・国債利払い",
-            "score": 54.9,
-            "sourceIds": [
-              "CBO_BUDGET_2026_2036"
-            ],
-            "read": "政府債務、財政赤字、純利払いの同時圧力。インフレで債務実質価値を下げても借換え費用が上がるパラドクスを監視。",
-            "state": "yellow",
-            "dataState": "estimated",
-            "zone": "yellow",
-            "zoneLabel": "中間・注意",
-            "distanceToDanger": 15.1,
-            "distanceToAttention": -19.9,
-            "positionPercent": 54.9,
-            "positionText": "危険線まで 15.1pt"
-          },
-          {
             "key": "inflation",
             "label": "インフレ",
             "score": 49.6,
@@ -9801,8 +9785,9 @@
           {
             "key": "fiscal",
             "label": "財政・国債利払い",
-            "score": 54.9,
+            "score": 55.9,
             "sourceIds": [
+              "CBO_FY2026_ACTUAL",
               "CBO_BUDGET_2026_2036"
             ],
             "read": "政府債務、財政赤字、純利払いの同時圧力。インフレで債務実質価値を下げても借換え費用が上がるパラドクスを監視。",
@@ -9810,10 +9795,10 @@
             "dataState": "estimated",
             "zone": "yellow",
             "zoneLabel": "中間・注意",
-            "distanceToDanger": 15.1,
-            "distanceToAttention": -19.9,
-            "positionPercent": 54.9,
-            "positionText": "危険線まで 15.1pt"
+            "distanceToDanger": 14.1,
+            "distanceToAttention": -20.9,
+            "positionPercent": 55.9,
+            "positionText": "危険線まで 14.1pt"
           },
           {
             "key": "inflation",
@@ -10021,9 +10006,9 @@
         "modelVersion": "KOYA-HEGEMONY-PARADOX-1.0",
         "dataState": "estimated",
         "label": "覇権国パラドクス早期警戒",
-        "score": 54.9,
+        "score": 55.1,
         "state": "yellow",
-        "nixonSimilarity": 51.9,
+        "nixonSimilarity": 52.1,
         "nixonState": "yellow",
         "conclusion": "財政・対外赤字・インフレ・関税には部分類似があるが、金兌換停止を迫られた1971年とは制度が異なる。",
         "formula": "ニクソン構造類似度＝財政20%＋物価18%＋対外不均衡17%＋基軸通貨信認20%＋関税12%＋エネルギー13%。総合早期警戒＝類似度25%＋海外ドル信用18%＋非銀行18%＋市場信用14%＋財政15%＋デジタルドル制度10%。",
@@ -10038,12 +10023,13 @@
           {
             "key": "fiscal",
             "label": "財政・戦略負担",
-            "score": 54.9,
+            "score": 55.9,
             "resemblance": "戦後・1971年前と同様、覇権維持、国内政策、国債利払いを同時に賄う制約が強まる。",
-            "current": "公衆保有債務101%・財政赤字5.8%・純利払い3.3%（各GDP比）。",
+            "current": "FY2026実績の公衆保有債務100%・財政赤字6.2%、純利払いはCBO見通し3.3%（各GDP比）。",
             "counterEvidence": "米国債市場は依然として世界最大級で、6月の海外資金は1,335億ドルのネット流入。",
             "paradox": "国債需要を呼ぶ高金利はドルを支える一方、政府利払いと民間借換え費用を押し上げる。",
             "sourceIds": [
+              "CBO_FY2026_ACTUAL",
               "CBO_BUDGET_2026_2036",
               "UST_TIC_JUN_2026"
             ],
@@ -10192,7 +10178,7 @@
           {
             "key": "inflation_debt",
             "label": "インフレによる債務圧縮",
-            "score": 53.9,
+            "score": 54.5,
             "support": "名目所得と税収を押し上げ、固定金利債務の実質価値を下げる。",
             "reversal": "家計実質資産を削り、新規国債利回り、借換え費用、純利払いを押し上げる。",
             "watch": "PCE/CPI、期待インフレ、実質金利、純利払い/GDP",
@@ -10206,7 +10192,7 @@
           {
             "key": "rates_treasury",
             "label": "高金利と国債需要",
-            "score": 62.9,
+            "score": 63.4,
             "support": "相対的な利回りが海外・国内資金を米国債へ引き付ける。",
             "reversal": "保有債券評価損、銀行・ファンドの流動性、政府利払いを悪化させる。",
             "watch": "10年債、入札テール、TIC、銀行含み損、MMF",
@@ -10236,7 +10222,7 @@
           {
             "key": "security_burden",
             "label": "安全保障と財政",
-            "score": 63.4,
+            "score": 63.8,
             "support": "防衛需要、同盟網、海上交通路、技術基盤を維持する。",
             "reversal": "財政余力を狭め、資源価格・保険料・物流費・生活費を上げる。",
             "watch": "紛争深刻度、Brent、海運、国防支出、国債利払い",
@@ -10251,13 +10237,13 @@
           {
             "key": "interest_security",
             "label": "国債利払いと安全保障余力",
-            "score": 61.8,
+            "score": 62.4,
             "support": "米国債の信用と高い市場流動性が大規模な国防・同盟・危機対応を資金面で支える。",
-            "reversal": "2026年の純利払い約1兆ドルは国防支出9180億ドルを約9%上回り、将来の安全保障・社会投資の選択肢を狭める。",
+            "reversal": "2026会計年度決算の純利払いは1兆517.54億ドル、国防支出は9,651.60億ドル。利払いが国防支出を約9%上回り、財政上の選択肢を圧迫する。",
             "watch": "純利払い/国防支出、平均利率、借換え満期、補正予算、紛争関連支出",
             "sourceIds": [
-              "CBO_BUDGET_2026_2036",
-              "CBO_DOD_2026_OUTLAYS"
+              "CBO_FY2026_ACTUAL",
+              "UST_FY2026_OUTLAYS_BY_FUNCTION"
             ],
             "state": "yellow",
             "dataState": "estimated"
@@ -10295,33 +10281,35 @@
         "facts": [
           {
             "key": "publicDebtGdp",
-            "value": 101,
+            "value": 100,
             "unit": "%・GDP比",
-            "observationDate": "2026",
+            "observationDate": "2026-09-30",
+            "retrievedAt": "2026-12-27T00:57:30Z",
             "dataState": "observed",
-            "sourceId": "CBO_BUDGET_2026_2036",
-            "sourceUrl": "https://www.cbo.gov/publication/61882",
-            "note": "2026年の公衆保有連邦債務。CBO見通し"
+            "sourceId": "CBO_FY2026_ACTUAL",
+            "sourceUrl": "https://www.cbo.gov/publication/61986",
+            "note": "2026会計年度末の公衆保有連邦債務。CBO実績集計"
           },
           {
             "key": "federalDeficitGdp",
-            "value": 5.8,
+            "value": 6.2,
             "unit": "%・GDP比",
-            "observationDate": "2026",
+            "observationDate": "2026-09-30",
+            "retrievedAt": "2026-12-27T00:57:30Z",
             "dataState": "observed",
-            "sourceId": "CBO_BUDGET_2026_2036",
-            "sourceUrl": "https://www.cbo.gov/publication/61882",
-            "note": "2026年の連邦財政赤字。CBO見通し"
+            "sourceId": "CBO_FY2026_ACTUAL",
+            "sourceUrl": "https://www.cbo.gov/publication/61986",
+            "note": "2026会計年度の連邦財政赤字。CBO実績集計"
           },
           {
             "key": "netInterestGdp",
             "value": 3.3,
             "unit": "%・GDP比",
             "observationDate": "2026",
-            "dataState": "observed",
+            "dataState": "estimated",
             "sourceId": "CBO_BUDGET_2026_2036",
-            "sourceUrl": "https://www.cbo.gov/publication/61882",
-            "note": "2026年の純利払い。約1兆ドル"
+            "sourceUrl": "https://www.cbo.gov/publication/62105",
+            "note": "2026会計年度の純利払いGDP比。CBOベースライン見通し"
           },
           {
             "key": "pceInflation",
@@ -10418,7 +10406,7 @@
             "value": 7,
             "unit": "%",
             "observationDate": "2026-03",
-            "dataState": "observed_partial",
+            "dataState": "estimated",
             "sourceId": "CBO_TARIFFS_2026_04",
             "sourceUrl": "https://www.cbo.gov/publication/62210",
             "note": "IEEPA関税終了後のCBO推計。2月24日以降の追加関税・変更を含まない"
@@ -10476,13 +10464,15 @@
           },
           {
             "key": "defenseOutlays",
-            "value": 918,
+            "value": 965.16,
             "unit": "10億ドル",
-            "observationDate": "2026",
+            "observationDate": "2026-09-30",
+            "retrievedAt": "2026-12-27T00:57:30Z",
             "dataState": "observed",
-            "sourceId": "CBO_BUDGET_2026_2036",
-            "sourceUrl": "https://www.cbo.gov/publication/62105",
-            "note": "2026年の国防支出見通し。裁量的・義務的支出を含む"
+            "sourceId": "UST_FY2026_OUTLAYS_BY_FUNCTION",
+            "sourceUrl": "https://fiscaldata.treasury.gov/static-data/published-reports/combined-statements/cs2026/2026_cs-final.pdf#page=18",
+            "transformation": "100万ドル ÷ 1,000 → 10億ドル",
+            "note": "2026会計年度の国防支出実績。財務省の機能別決算"
           },
           {
             "key": "geniusActStatus",
@@ -10548,8 +10538,8 @@
           }
         ],
         "derived": {
-          "interestToDefensePct": 108.9,
-          "interestMinusDefense": 82,
+          "interestToDefensePct": 109,
+          "interestMinusDefense": 86.6,
           "stablecoinProjectionToBillsPct": 28.6,
           "stablecoinProjectionRangeToBillsPct": "約14〜43%",
           "digitalDollarArchitecture": 60,
@@ -10978,7 +10968,7 @@
             "家計・機関別の実質国債保有損益",
             "資本規制と強制的国債需要の現代比較指標"
           ],
-          "score": 32.9,
+          "score": 33.2,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -10986,7 +10976,7 @@
             {
               "key": "fiscal",
               "label": "財政・国債利払い",
-              "score": 54.9
+              "score": 55.9
             },
             {
               "key": "inflation",
@@ -11046,7 +11036,7 @@
             "国別銀行の自国債保有集中",
             "国債CDS・クロスボーダー決済分断の統合"
           ],
-          "score": 32.8,
+          "score": 33,
           "state": "green",
           "dataCoverage": 76,
           "dataState": "estimated",
@@ -11059,7 +11049,7 @@
             {
               "key": "fiscal",
               "label": "財政・国債利払い",
-              "score": 54.9
+              "score": 55.9
             },
             {
               "key": "liquidity",
@@ -11629,7 +11619,7 @@
         "dataState": "observed",
         "sourceId": "FRED_SAHMREALTIME",
         "sourceUrl": "https://fred.stlouisfed.org/series/SAHMREALTIME",
-        "fetchedAt": "2026-12-27T00:48:47.820Z",
+        "fetchedAt": "2026-12-27T00:58:26.069Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -57.14285714285715,
@@ -11651,7 +11641,7 @@
         "dataState": "observed",
         "sourceId": "FRED_T10Y3M",
         "sourceUrl": "https://fred.stlouisfed.org/series/T10Y3M",
-        "fetchedAt": "2026-12-27T00:48:47.726Z",
+        "fetchedAt": "2026-12-27T00:58:25.988Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -38.297872340425535,
@@ -11673,7 +11663,7 @@
         "dataState": "observed",
         "sourceId": "FRED_ICSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/ICSA",
-        "fetchedAt": "2026-12-27T00:48:47.843Z",
+        "fetchedAt": "2026-12-27T00:58:26.048Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -8.585858585858585,
@@ -11695,7 +11685,7 @@
         "dataState": "observed",
         "sourceId": "FRED_CCSA",
         "sourceUrl": "https://fred.stlouisfed.org/series/CCSA",
-        "fetchedAt": "2026-12-27T00:48:47.753Z",
+        "fetchedAt": "2026-12-27T00:58:26.049Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -3.5046728971962593,
@@ -11717,7 +11707,7 @@
         "dataState": "observed",
         "sourceId": "FRED_UNRATE",
         "sourceUrl": "https://fred.stlouisfed.org/series/UNRATE",
-        "fetchedAt": "2026-12-27T00:48:48.125Z",
+        "fetchedAt": "2026-12-27T00:58:26.084Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -2.4390243902438935,
@@ -11747,7 +11737,7 @@
         "dataState": "observed",
         "sourceId": "FRED_JTSJOL",
         "sourceUrl": "https://fred.stlouisfed.org/series/JTSJOL",
-        "fetchedAt": "2026-12-27T00:48:47.701Z",
+        "fetchedAt": "2026-12-27T00:58:25.937Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 5.507839127471037,
@@ -11769,7 +11759,7 @@
         "dataState": "observed",
         "sourceId": "FRED_TEMPHELPS",
         "sourceUrl": "https://fred.stlouisfed.org/series/TEMPHELPS",
-        "fetchedAt": "2026-12-27T00:48:47.651Z",
+        "fetchedAt": "2026-12-27T00:58:25.945Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -0.11539992041385005,
@@ -11791,7 +11781,7 @@
         "dataState": "observed",
         "sourceId": "FRED_PCEC96",
         "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
-        "fetchedAt": "2026-12-27T00:48:47.668Z",
+        "fetchedAt": "2026-12-27T00:58:26.078Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.34217531626188347,
@@ -11813,7 +11803,7 @@
         "dataState": "observed",
         "sourceId": "FRED_RSAFS",
         "sourceUrl": "https://fred.stlouisfed.org/series/RSAFS",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.025Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 1.1122184680122382,
@@ -11835,7 +11825,7 @@
         "dataState": "observed",
         "sourceId": "FRED_INDPRO",
         "sourceUrl": "https://fred.stlouisfed.org/series/INDPRO",
-        "fetchedAt": "2026-12-27T00:48:48.006Z",
+        "fetchedAt": "2026-12-27T00:58:25.952Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 0.053014593685185574,
@@ -11857,7 +11847,7 @@
         "dataState": "observed",
         "sourceId": "FRED_HOUST",
         "sourceUrl": "https://fred.stlouisfed.org/series/HOUST",
-        "fetchedAt": "2026-12-27T00:48:47.968Z",
+        "fetchedAt": "2026-12-27T00:58:25.944Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -6.953125000000004,
@@ -11879,7 +11869,7 @@
         "dataState": "observed",
         "sourceId": "FRED_MORTGAGE30US",
         "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
-        "fetchedAt": "2026-12-27T00:48:47.706Z",
+        "fetchedAt": "2026-12-27T00:58:26.050Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 2.560455192034139,
@@ -11901,7 +11891,7 @@
         "dataState": "observed",
         "sourceId": "FRED_NFCI",
         "sourceUrl": "https://fred.stlouisfed.org/series/NFCI",
-        "fetchedAt": "2026-12-27T00:48:48.112Z",
+        "fetchedAt": "2026-12-27T00:58:26.027Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": -15.769230769230768,
@@ -11923,7 +11913,7 @@
         "dataState": "observed",
         "sourceId": "FRED_BAMLH0A0HYM2",
         "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
-        "fetchedAt": "2026-12-27T00:48:47.707Z",
+        "fetchedAt": "2026-12-27T00:58:26.058Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 30.03663003663004,
@@ -11945,7 +11935,7 @@
         "dataState": "observed",
         "sourceId": "FRED_VIXCLS",
         "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
-        "fetchedAt": "2026-12-27T00:48:47.707Z",
+        "fetchedAt": "2026-12-27T00:58:25.968Z",
         "authenticationState": "authenticated",
         "retrievalTransport": "FRED_API_v2",
         "change3m": 3.293807641633739,
@@ -11982,11 +11972,11 @@
     "label": "koya 総合判断・経営監視圧力指数",
     "modelVersion": "KOYA-OVERALL-PRESSURE-1.0",
     "dataState": "estimated",
-    "score": 44.9,
+    "score": 45,
     "state": "yellow",
     "zoneLabel": "注意・重点監視",
     "dataCoverage": 100,
-    "distanceToDanger": 25.1,
+    "distanceToDanger": 25,
     "thresholds": {
       "attention": 35,
       "midpoint": 50,
@@ -12013,7 +12003,7 @@
       {
         "key": "fiscal_hegemony",
         "label": "財政・覇権構造",
-        "score": 54.9,
+        "score": 55.1,
         "weight": 0.13,
         "sourceIds": [
           "CBO_BUDGET_2026_2036",
@@ -12130,7 +12120,7 @@
       {
         "key": "fiscal_hegemony",
         "label": "財政・覇権構造",
-        "score": 54.9,
+        "score": 55.1,
         "state": "yellow"
       }
     ],
@@ -12228,7 +12218,7 @@
       {
         "key": "treasury_dollar_regime",
         "label": "米国債・ドル制度転換圧力",
-        "score": 56,
+        "score": 56.1,
         "state": "yellow",
         "dataState": "estimated",
         "orientation": "risk",
@@ -12687,7 +12677,7 @@
             "value": 5.02,
             "unit": "%",
             "observationDate": "2026-12-22",
-            "retrievedAt": "2026-12-27T00:48:48.274Z",
+            "retrievedAt": "2026-12-27T00:58:26.369Z",
             "dataState": "observed",
             "sourceId": "FRED_DGS10",
             "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
@@ -12753,7 +12743,7 @@
           "sourceUrl": "https://treasurydirect.gov/auctions/announcements-data-results/"
         },
         "optionalBusinessTranslation": "ドル円への方向予測には使わず、ドル購買力・米国家計信用・円建て原価の三経路を別々に確認する。",
-        "relatedHegemonyScore": 54.9,
+        "relatedHegemonyScore": 55.1,
         "priorityScore": 64,
         "scoreWeights": {
           "evidenceQualityCoverage": 0.35,
@@ -12825,7 +12815,7 @@
             "value": 181000,
             "unit": "件",
             "observationDate": "2026-12-19",
-            "retrievedAt": "2026-12-27T00:48:47.843Z",
+            "retrievedAt": "2026-12-27T00:58:26.048Z",
             "dataState": "observed",
             "sourceId": "FRED_ICSA",
             "sourceUrl": "https://fred.stlouisfed.org/series/ICSA"
@@ -12836,7 +12826,7 @@
             "value": 1652000,
             "unit": "件",
             "observationDate": "2026-12-12",
-            "retrievedAt": "2026-12-27T00:48:47.753Z",
+            "retrievedAt": "2026-12-27T00:58:26.049Z",
             "dataState": "observed",
             "sourceId": "FRED_CCSA",
             "sourceUrl": "https://fred.stlouisfed.org/series/CCSA"
@@ -12847,7 +12837,7 @@
             "value": -6,
             "unit": "千人",
             "observationDate": "2026-11-01",
-            "retrievedAt": "2026-12-27T00:48:48.489Z",
+            "retrievedAt": "2026-12-27T00:58:26.494Z",
             "dataState": "observed",
             "sourceId": "FRED_PAYEMS",
             "sourceUrl": "https://fred.stlouisfed.org/series/PAYEMS"
@@ -13562,23 +13552,23 @@
   "health": {
     "status": "passed_with_warnings",
     "label": "主要機能は正常・要確認項目あり",
-    "checkedAt": "2026-12-27T00:48:55.765Z",
+    "checkedAt": "2026-12-27T00:58:32.941Z",
     "totals": {
       "failed": 0,
       "unknown": 4,
       "stale": 3,
       "total": 397,
-      "observed": 113,
-      "observedPartial": 243,
-      "estimated": 34
+      "observed": 112,
+      "observedPartial": 242,
+      "estimated": 36
     },
     "scopeBreakdown": {
       "monitorCore": {
         "total": 397,
         "stateCounts": {
-          "observed_partial": 243,
-          "estimated": 34,
-          "observed": 113,
+          "observed_partial": 242,
+          "estimated": 36,
+          "observed": 112,
           "stale_observed": 3,
           "unknown": 4
         }
@@ -13588,17 +13578,17 @@
       },
       "independentIndicatorCore": {
         "total": 161,
-        "currentObservedSharePct": 86.3,
-        "observedEvidenceSharePct": 88.2,
+        "currentObservedSharePct": 85.1,
+        "observedEvidenceSharePct": 87,
         "staleObservedSharePct": 1.9
       },
       "allJsonStateNodes": {
-        "total": 628,
+        "total": 627,
         "stateCounts": {
-          "observed_partial": 255,
+          "observed_partial": 254,
           "unknown": 11,
-          "observed": 174,
-          "estimated": 181,
+          "observed": 173,
+          "estimated": 182,
           "blocked_or_failed": 2,
           "stale_observed": 5
         },
@@ -13606,14 +13596,14 @@
       }
     },
     "quality": {
-      "currentObservedSharePct": 89.7,
-      "observedEvidenceSharePct": 90.4,
+      "currentObservedSharePct": 89.2,
+      "observedEvidenceSharePct": 89.9,
       "staleObservedSharePct": 0.8,
-      "decisionCurrentObservedSharePct": 86.3,
+      "decisionCurrentObservedSharePct": 85.1,
       "decisionStaleObservedSharePct": 1.9,
       "decisionScope": "independent_external_indicator_core_excluding_world_map_and_derived_panels",
-      "estimatedSharePct": 8.6,
-      "mapExcludedCurrentObservedSharePct": 86.3,
+      "estimatedSharePct": 9.1,
+      "mapExcludedCurrentObservedSharePct": 85.1,
       "definitions": {
         "currentObservedSharePct": "observedとobserved_partialの合計÷監視本体総数",
         "observedEvidenceSharePct": "observed・observed_partial・stale_observedの合計÷監視本体総数",
@@ -13742,9 +13732,9 @@
         "label": "覇権国パラドクス早期警戒",
         "total": 25,
         "counts": {
-          "observed": 20,
-          "observed_partial": 3,
-          "estimated": 2
+          "observed": 19,
+          "estimated": 4,
+          "observed_partial": 2
         },
         "failedIds": []
       },
@@ -13787,7 +13777,7 @@
       {
         "id": "freshnessGate",
         "result": "passed",
-        "note": "独立外部指標（地図・派生判断パネルを除外）の現行実測 86.3%（基準85%以上）・旧実測 1.9%（基準10%以下）。地図・派生パネルは別表示"
+        "note": "独立外部指標（地図・派生判断パネルを除外）の現行実測 85.1%（基準85%以上）・旧実測 1.9%（基準10%以下）。地図・派生パネルは別表示"
       },
       {
         "id": "japanUsTreasury",
@@ -13817,7 +13807,7 @@
       {
         "id": "overallJudgment",
         "result": "passed",
-        "note": "8領域・総合 44.9"
+        "note": "8領域・総合 45"
       },
       {
         "id": "businessCompass",
@@ -13860,7 +13850,7 @@
     "id": "KOYA_DECISION_RELIABILITY_1_0",
     "dataState": "estimated",
     "score": 79,
-    "rawScore": 90.7,
+    "rawScore": 90.3,
     "cap": 79,
     "grade": "B",
     "label": "条件付きで判断補助に利用可能",
@@ -13894,15 +13884,15 @@
       {
         "key": "freshness",
         "label": "鮮度",
-        "score": 86.3,
+        "score": 85.1,
         "weight": 0.25,
         "dataState": "observed",
-        "note": "独立外部指標 86.3% / 旧実測 1.9%（地図・派生判断パネルを除外）"
+        "note": "独立外部指標 85.1% / 旧実測 1.9%（地図・派生判断パネルを除外）"
       },
       {
         "key": "traceability",
         "label": "証拠・出典追跡",
-        "score": 90.4,
+        "score": 89.9,
         "weight": 0.2,
         "dataState": "observed",
         "note": "観測値・旧実測のsource_id保持率"
@@ -13966,7 +13956,7 @@
   "globalSourceNetwork": {
     "modelVersion": "KOYA-GLOBAL-SOURCE-NETWORK-1.0",
     "strategy": "official_api_adapter_registry",
-    "generatedAt": "2026-12-27T00:48:59.223Z",
+    "generatedAt": "2026-12-27T00:58:35.844Z",
     "dataState": "observed_partial",
     "principle": "一次・公式APIを数値取得の主経路、文書・ニュース・動画を発見リードとし、取得成功をURL登録と分離する。",
     "activeProbes": [
@@ -13976,7 +13966,7 @@
         "family": "currency_credit",
         "cadence": "daily",
         "dataState": "observed",
-        "checkedAt": "2026-12-27T00:48:55.831Z",
+        "checkedAt": "2026-12-27T00:58:33.027Z",
         "sourceUrl": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[number]=1&page[size]=1",
         "sample": {
           "observationDate": "2026-12-23",
@@ -13990,7 +13980,7 @@
         "family": "economy",
         "cadence": "annual",
         "dataState": "observed",
-        "checkedAt": "2026-12-27T00:48:55.867Z",
+        "checkedAt": "2026-12-27T00:58:33.082Z",
         "sourceUrl": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=10",
         "sample": {
           "observationDate": "2025",
@@ -14004,7 +13994,7 @@
         "family": "credit_liquidity",
         "cadence": "daily",
         "dataState": "observed_partial",
-        "checkedAt": "2026-12-27T00:48:55.868Z",
+        "checkedAt": "2026-12-27T00:58:33.083Z",
         "sourceUrl": "https://data.financialresearch.gov/v1/series/dataset?dataset=tyld",
         "sample": {
           "observationDate": null,
